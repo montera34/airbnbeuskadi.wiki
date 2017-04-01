@@ -34,3 +34,10 @@ https://atom.io
 **Superset**  
 Superset is a data exploration platform designed to be visual, intuitive, and interactive  
 http://nerds.airbnb.com/ 
+
+**Repositorio de herramientas open source de Airbnb**  
+https://github.com/airbnb
+
+**Airbnb Engineering**  
+Plataforma de Airbnb que ofrece herramientas e información para interactuar con sus datos. No ofrece acceso a los datos en sí.  
+http://nerds.airbnb.com/
