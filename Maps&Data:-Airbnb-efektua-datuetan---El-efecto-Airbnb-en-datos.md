@@ -20,7 +20,7 @@ En esta wiki puedes encontrar toda la información práctica relacionada con el 
 ### Análisis y visualización de datos
 + [Euskadi en Inside Airbnb](http://insideairbnb.com/euskadi/).
 + [Bilbao Airbnb Data and Analytics](https://www.airdna.co/city/es/bilbao). Abril 2017
-+ [](https://www.airdna.co/city/es/donostia-san-sebastian).Abril 2017.
++ [Donosti Airbnb Data and Analytics](https://www.airdna.co/city/es/donostia-san-sebastian).Abril 2017.
 + [¿Cuál es la edad de tus vecinos?](http://www.elconfidencial.com/espana/2017-02-19/edad-mayoritaria-barrios-espana-padron_1333798/) Gráfico de edad por barrios.
 
 ## Datos
