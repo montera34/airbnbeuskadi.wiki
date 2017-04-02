@@ -26,7 +26,7 @@ Con estos datos podremos calcular:
 + Número de alojamientos de Airbnb por barrio. 
 
 Para la proporción de viviendas de Airbnb respecto del total:
-+ [Número de viviendas por barrio](http://opendata.euskadi.eus/catalogo/-/viviendas-de-la-c-a-de-euskadi-por-barrios-de-los-municipios-de-mas-de-10-000-habitantes-segun-tipo-y-caracteristicas-de-las-viviendas-familiares-principales/). Viviendas de la C.A. de Euskadi por barrios de los municipios de más de 10.000 habitantes.
++ [Número de viviendas por barrio](http://opendata.euskadi.eus/catalogo/-/viviendas-de-la-c-a-de-euskadi-por-barrios-de-los-municipios-de-mas-de-10-000-habitantes-segun-tipo-y-caracteristicas-de-las-viviendas-familiares-principales/). Viviendas de la C.A. de Euskadi por barrios de los municipios de más de 10.000 habitantes. Los datos en limpios en .csv utilizable: [/data/viviendas-barrios-donostia.csv](https://raw.githubusercontent.com/montera34/airbnbeuskadi/master/data/viviendas-barrios-donostia.csv)
 
 ### 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
 
