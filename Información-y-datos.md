@@ -34,10 +34,19 @@ En esta wiki puedes encontrar toda la información práctica relacionada con el 
 
 ### Datos ya tratados, listos para ser usados
 
-+ [Datos de Airbnb en Euskadi](https://github.com/montera34/airbnbeuskadi/tree/master/data). Proporcionados por Insideairbnb. Limpiados por nosotros. [Leyenda](https://github.com/montera34/airbnbeuskadi/blob/master/data/listings_legend.md) para entender los archivos.
++ [Datos de Airbnb en Euskadi](https://github.com/montera34/airbnbeuskadi/tree/master/data). Proporcionados por Insideairbnb. 
+[Leyenda](https://github.com/montera34/airbnbeuskadi/blob/master/data/listings_legend.md) para entender los archivos. Limpiados por nosotros en dos archivos:
+  + Todos los campos. https://github.com/montera34/airbnbeuskadi/blob/master/data/listings_euskadi.csv
+  + Eliminados los campos que dan problemas por comillasmal escapadas. https://github.com/montera34/airbnbeuskadi/blob/master/data/listings_euskadi_simple.csv
++ Contornos de barrios en Donostia. [Shapefile en .zip](https://github.com/montera34/airbnbeuskadi/raw/master/data/barrios-donostia.zip).
++ Contornos de barrios en Euskadi. [Shapefile en .zip](https://github.com/montera34/airbnbeuskadi/raw/master/data/BARRIOS_EUSTAT_5000_WGS84.zip).
+
+### Datos originales sin tratar 
++ Insideairbnb.com:
+  + http://data.insideairbnb.com/spain/pv/euskadi/2017-03-24/data/calendar.csv.gz 
+  + http://data.insideairbnb.com/spain/pv/euskadi/2017-03-24/data/listings.csv.gz 
+  + http://data.insideairbnb.com/spain/pv/euskadi/2017-03-24/data/reviews.csv.gz 
 + [Alojamientos turísticos en euskadi](http://opendata.euskadi.eus/catalogo/-/alojamientos/). Datos descargables de calidad de todos los establecimientos turísticos de Euskadi. En varios formatos: JSON, API, XLS...  
 + [Viviendas de la C.A. de Euskadi por barrios](http://opendata.euskadi.eus/catalogo/-/viviendas-de-la-c-a-de-euskadi-por-barrios-de-los-municipios-de-mas-de-10-000-habitantes-segun-tipo-y-caracteristicas-de-las-viviendas-familiares-principales/) de los municipios de más de 10.000 habitantes, según tipo y características de las viviendas familiares principalesViviendas de la C.A. de Euskadi por barrios de los municipios de más de 10.000 habitantes, según tipo y características de las viviendas familiares principales
-
-### Datos sin tratar
-
++ [Contornos de barrios en Euskadi](ftp://ftp.geo.euskadi.eus/cartografia/Limites/Unidades_estadisticas/BARRIOS_EUSTAT_5000_ETRS89.zip) de GeoEuskadi.
 + [Población por edad en Donosti](https://www.donostia.eus/info/ciudadano/mayores_presentacion.nsf/voWebContenidosId/NT00000A0A?OpenDocument&idioma=cas&id=A483407405217&cat=&doc=D) (y mayores de 65 años por barrio).
