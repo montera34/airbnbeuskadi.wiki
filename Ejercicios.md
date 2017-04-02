@@ -10,7 +10,7 @@ Pasos genéricos para todas las preguntas:
 
 ## ¿Cómo se concentra la oferta por barrios de Airbnb?
 
-#### 1 Qué análisis o visualización responde a la pregunta
+### 1 Qué análisis o visualización responde a la pregunta
 
 Dos análisis complementarios:
 + Un mapa en el que se vean las áreas o los contornos de los barrios y los pisos Airbnb representados por puntos. Quizás las áreas están representadas con un código de color según la cantidad de pisos Airbnb
@@ -18,12 +18,12 @@ Dos análisis complementarios:
 
 Referencias: [Airbnb vs Berlin](http://airbnbvsberlin.com)
 
-#### 2 Qué datos necesito y dónde los encuentro
+### 2 Qué datos necesito y dónde los encuentro
 
 + Número de pisos Airbnb por barrio. 
 + Contorno de barrios. https://github.com/montera34/airbnbeuskadi/blob/master/data/original/BARRIOS_EUSTAT_5000_ETRS89.zip
 
-#### 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
+### 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
 
 **Número de pisos Airbnb por barrio**  
 Los datos disponibles de Airbnb no están segmentados por barrio. Sin embargo sí que tienen asociado el código postal. Hay que hacer una tabla de equivalencia entre barrios y códigos postales. Con esta table podemos recorrer los registros de Inside Airbnb y añadir una columna que sea barrio.
@@ -35,7 +35,7 @@ Ahora que tiene su proyección correcta aparecerá donde debe en el mapa. Ahora 
 
 Por último hay que comprimir los archivos descargados en un ZIP para poder subirlo a Carto.com, herramienta que usaremos para hacer el mapa.
 
-#### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
+### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
 
 **Mapa**  
 Para producir el mapa usaremos Carto.com. Si no lo hemos hecho ya, añadimos a nuestro listado de datasets los datos que necesitamos: el archivos ZIP con los contornos de los barrios y el CSV con los pisos de Airbnb. A continuación creamos un mapa y le añadimos cada uno de los dataset como capa.
