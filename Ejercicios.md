@@ -7,42 +7,63 @@ Pasos genéricos para todas las preguntas:
 3. Qué herramientas uso para preparar los datos y producir la visualización. Qué pasos debo seguir
 4. Qué herramientas uso para producir la visualización. Qué pasos debo seguir
 
-
 ## ¿Cómo se concentra la oferta por barrios de Airbnb?
 
 ### 1 Qué análisis o visualización responde a la pregunta
 
 Dos análisis complementarios:
-+ Un mapa en el que se vean las áreas o los contornos de los barrios y los pisos Airbnb representados por puntos. Quizás las áreas están representadas con un código de color según la cantidad de pisos Airbnb
++ Un mapa en el que se vean os contornos de los barrios y los pisos de Airbnb representados por puntos. Las áreas pueden tener con un código de color que indique la cantidad de pisos de Airbnb en esa zona o la proporción de viviendas de Airbnb respecto del total. Esta segunda opción, la proporcionalidad, es más indicada para un [mapa de cloropletas](https://es.wikipedia.org/wiki/Mapa_coropl%C3%A9tico).
 + Un diagrama de barras de la cantidad de pisos airbnb por barrio.
 
 Referencias: [Airbnb vs Berlin](http://airbnbvsberlin.com)
 
 ### 2 Qué datos necesito y dónde los encuentro
 
-+ Número de pisos Airbnb por barrio. 
++ Listado de alojamientos de Airbnb geolocaliados (con latitud y longitud). [/data/listings_donostia_simple.csv](https://raw.githubusercontent.com/montera34/airbnbeuskadi/master/data/listings_donostia_simple.csv)
 + Contorno de barrios. https://github.com/montera34/airbnbeuskadi/blob/master/data/original/BARRIOS_EUSTAT_5000_ETRS89.zip
+
+Con estos datos podremos calcular:
++ Número de alojamientos de Airbnb por barrio. 
+
+Para la proporción de viviendas de Airbnb respecto del total:
++ [Número de viviendas por barrio](http://opendata.euskadi.eus/catalogo/-/viviendas-de-la-c-a-de-euskadi-por-barrios-de-los-municipios-de-mas-de-10-000-habitantes-segun-tipo-y-caracteristicas-de-las-viviendas-familiares-principales/). Viviendas de la C.A. de Euskadi por barrios de los municipios de más de 10.000 habitantes.
 
 ### 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
 
 **Número de pisos Airbnb por barrio**  
-Los datos disponibles de Airbnb no están segmentados por barrio. Sin embargo sí que tienen asociado el código postal. Hay que hacer una tabla de equivalencia entre barrios y códigos postales. Con esta table podemos recorrer los registros de Inside Airbnb y añadir una columna que sea barrio.
+Los datos disponibles de Airbnb no están segmentados por barrio. Para calcular el número de alojamienos por barrio vamos a usar Carto (como método alternativo podemos usar QGIS).
+
+Opcional: Sin embargo los alojamientos sí que tienen asociado el código postal. Habría que hacer una tabla de equivalencia entre barrios y códigos postales. Con esta tabla podemos recorrer los registros de Inside Airbnb y añadir una columna que sea barrio. Esta unión de tablas puede ralizarse con QGIS.
 
 **Contorno de barrios**  
-Para poder usar el shapefile de Donosti (ftp://ftp.geo.euskadi.eus/cartografia/Limites/Unidades_estadisticas/BARRIOS_EUSTAT_5000_ETRS89.zip) hace falta cambiar su sistema de proyección proyección a "EPSG:25830 Name:ETRS89 / UTM zone 30N". Eso se puede hacer desde QGIS. Una vez se a añadido la capa, se hacé click sobre ella y botón derecho para acceder al menú "Set layer CRS". Una vez abierta esa ventana se filtra por "EPSG:25830" para encontrar y aplicar la proyección deseada.
+Para poder usar el shapefile de barios de Donostia - San Sebastián (ftp://ftp.geo.euskadi.eus/cartografia/Limites/Unidades_estadisticas/BARRIOS_EUSTAT_5000_ETRS89.zip) hace falta cambiar su sistema de proyección a "EPSG:25830 Name:ETRS89 / UTM zone 30N". Eso se puede hacer desde QGIS. Una vez se a añadido la capa, se hacé click sobre ella y botón derecho para acceder al menú "Set layer CRS". Una vez abierta esa ventana se filtra por "EPSG:25830" para encontrar y aplicar la proyección deseada.
 
-Ahora que tiene su proyección correcta aparecerá donde debe en el mapa. Ahora tenemos que salvar de nuevo la capa ("save as" con el botón derecho) y salvarlo como ESRI shapefile seleccionando como CRS "EPSG:4326, WGS84").
+Ahora que tiene su proyección correcta aparecerá donde debe en el mapa (por defecto QGIS utiiza la proyección "EPSG:4326, WGS84". Ahora tenemos que salvar de nuevo la capa ("save as" con el botón derecho sobre el nombre de la capa) y salvarlo como "ESRI shapefile" seleccionando como CRS "EPSG:4326, WGS84").
 
-Por último hay que comprimir los archivos descargados en un ZIP para poder subirlo a Carto.com, herramienta que usaremos para hacer el mapa.
+Por último hay que comprimir los archivos generados en un ZIP [/data/BARRIOS_EUSTAT_5000_WGS84.zip](https://github.com/montera34/airbnbeuskadi/raw/master/data/BARRIOS_EUSTAT_5000_WGS84.zip)para poder subirlo a Carto.com, herramienta que usaremos para hacer el mapa.
+
+Este archivo contendrá todos los barrios de Euskadi. Se puede editar la tabla asociada a esa capa en QGIS [a completar explicación] y quitar todos los barrios que no nos interesen para dejar solamente los barrios de Donostia. El archivo con solo los barrios de Donostia puedes descargarlo aquí [/data/barrios-donostia.zip](https://github.com/montera34/airbnbeuskadi/raw/master/data/barrios-donostia.zip).
 
 ### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
 
-**Mapa**  
-Para producir el mapa usaremos Carto.com. Si no lo hemos hecho ya, añadimos a nuestro listado de datasets los datos que necesitamos: el archivos ZIP con los contornos de los barrios y el CSV con los pisos de Airbnb. A continuación creamos un mapa y le añadimos cada uno de los dataset como capa.
+**Mapa de cloropletas 1: número de puntos en cada región**  
+Para producir el mapa usaremos Carto.com. Si no lo hemos hecho ya, añadimos a nuestro listado de datasets los datos que necesitamos: el archivos ZIP con los contornos de los barrios y el CSV con los alojamientos de Airbnb. A continuación creamos un mapa y le añadimos cada uno de los dataset como capa.
+
+Crea la columna `alojamientos` en la tabla de los contornos `barrios-donostia`, ponla como valor numérico y se ejecuta este el script de SQL desde la capa `barrios-donostia`:
+
+`UPDATE barrios-donostia SET alojamientos = (SELECT count(*) FROM listings_donostia_simple WHERE ST_Intersects(the_geom, barrios-donostia.the_geom))`
+
+Donde `barrios-donostia` son los contornos y `listings_donostia_simple` los puntos.
+
+Este script de SQL llenará la columna `alojamientos` con los puntos que haya en cada uno de los contornos.
+
+Manual en youtube para hace mapa de cloropletas en Carto: https://youtu.be/ULZE7pUW4y4 
+
+** Mapa de cloropletas 2: proporción de pisos por barrio
+
+Completar: https://carto.com/academy/courses/sql-postgis/joining-data
 
 **Diagrama de barras**  
-
-
 
 ## ¿Cómo está repartida la propiedad de los pisos de Airbnb?
 
