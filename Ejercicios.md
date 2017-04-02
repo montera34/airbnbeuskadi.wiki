@@ -48,7 +48,7 @@ Para producir el mapa usaremos Carto.com. Si no lo hemos hecho ya, añadimos a n
 
 ### 1 Qué análisis o visualización responde a la pregunta
 Tres análisis complementarios:
-+ Un mapa en el que se vean los pisos Airbnb representados por puntos siguiendo un código de color en función del propietario. Referencia: [Reportaje de El Español](http://datos.elespanol.com/proyectos/airbnb/).
++ Un mapa en el que se vean los pisos Airbnb representados por puntos siguiendo un código de color en función del propietario. Cada propietario en una capa que se puede activar y desactivar. Referencia: [Reportaje de El Español](http://datos.elespanol.com/proyectos/airbnb/).
 + Un diagrama de barras o de tarta representando la cantidad de anuncios de los 10 usuarios con más anuncios. Referencia: [Airbnb vs Berlin](http://airbnbvsberlin.com).
 + Frases que cuenten el porcentaje sobre el total de pisos en manos de los 10, los 20, los 50... usuarios con más pisos. Referencia: [Estudio previo de numeroteca](https://numeroteca.github.io/airbnb-donostia-euskadi.html).
 
@@ -61,27 +61,67 @@ Tres análisis complementarios:
 ### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
 
 
-## ¿Cuántos anuncios en Airbnb son "legales"? ¿Cuántos ilegales? ¿Cuál es la distribución de ambos tipos por barrios?
+## ¿Cuántos anuncios en Airbnb son "legales"? ¿Cuántos ilegales, no legales o alegales? ¿Cuál es la distribución de ambos tipos por barrios?
 
 ### 1 Qué análisis o visualización responde a la pregunta
++ Una frase del tipo: "El X% de los pisos de Donosti anunciados en Airbnb tienen licencia." Y una explicación escrita de lo que significa tener licencia.
++ Un mapa con las áreas de los barrios de fondo y los pisos de Airbnb representados por puntos en dos colores: con y sin licencia.
 
 ### 2 Qué datos necesito y dónde los encuentro
++ Total anuncios en Airbnb
++ Total anuncios con licencia
+
 ### 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
+Variables requires_licence y license del archivo listings de Inside Airbnb.
+
 ### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
 
 
-## ¿Qué cantidad de anuncios Airbnb son pisos completos? ¿ Cuántos son habitaciones?
+## ¿Qué cantidad de anuncios Airbnb son pisos completos? ¿Cuántos son habitaciones?
 
 ### 1 Qué análisis o visualización responde a la pregunta
++ Una frase del tipo: "Tantos anuncios, el X% del total de Donosti, son pisos completos."
+
 ### 2 Qué datos necesito y dónde los encuentro
++ Total de anuncios en Airbnb
++ Clasificación de anuncios por tipo: piso, habitación...
+
 ### 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
+Variables property_type del archivo listings de Inside Airbnb.
+
 ### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
 
 
 ## ¿Qué porcentaje del total de plazas de alojamiento turístico no están "reguladas"? ¿Qué cantidad de alojamientos turísticos son pisos Airbnb?
 
-## ¿Cuánta actividad hay en Airbnb en Donosti? ¿Cuántas reservas hay en Airbnb durante un año?
+### 1 Qué análisis o visualización responde a la pregunta
++ Una frase del tipo: "Tantos alojamientos de un total de tanto, el X%, no están regulados. De los no regulados, tantos son pisos anunciados en Airbnb."
+
+### 2 Qué datos necesito y dónde los encuentro
++ Cantidad total alojamientos turísticos, y cantidad con licencia.
++ Cantidad total de anuncios en Airbnb, y cantidad con licencia.
+
+### 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
+### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
+
+
+## ¿Cuánta actividad hay en Airbnb en Donosti? ¿Cuántas reservas hay en Airbnb durante un año? ¿Cuál ha sido la evolución durante los 10 últimos años?
+
+### 1 Qué análisis o visualización responde a la pregunta
+Para medir la actividad podemos tomar como indicador el número de reservas en Airbnb. Como en Airbnb es obligatorio dejar un comentario tras haber estado 
+### 2 Qué datos necesito y dónde los encuentro
++ Cantidad total de comentarios.
+
+### 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
+### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
+
 
 ## Comparativa entre capitales vascas. Comparativa con otras ciudades (Madrid, Barcelona y Mallorca).
+
+### 1 Qué análisis o visualización responde a la pregunta
+### 2 Qué datos necesito y dónde los encuentro
+### 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
+### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
+
 
 ## ¿Cómo se anuncian los pisos? Un análisis de las palabras usadas.
