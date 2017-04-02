@@ -65,15 +65,41 @@ Crea la columna `alojamientos` en la tabla de los contornos `barrios-donostia`, 
 
 Donde `barrios-donostia` son los contornos y `listings_donostia_simple` los puntos.
 
-Este script de SQL llenará la columna `alojamientos` con los puntos que haya en cada uno de los contornos.
+Este script de SQL llenará la columna `alojamientos` con  el número de puntos que haya en cada contorno. Si visitas de nuevo la tabla de datos `barrios_donostia` podrás ver lo datos que hay en la columna `alojamientos`. Nota: insideairbnb a veces posiciona los puntos en el mar (y por tanto fuera de la zona delimitada como barrio) por lo tanto el número total de puntos será algo menor que el total de alojamientos listados en airbnb.
 
-Manual en youtube para hace mapa de cloropletas en Carto: https://youtu.be/ULZE7pUW4y4 
+Manual en youtube para hace mapa de cloropletas a partir de puntos y regiones en Carto: https://youtu.be/ULZE7pUW4y4 
 
-** Mapa de cloropletas 2: proporción de pisos por barrio
+**Mapa de cloropletas 2: proporción de pisos por barrio**
 
-Completar: https://carto.com/academy/courses/sql-postgis/joining-data
+Para hacer este paso necesitamos unir información que está en diferentes archivos. En concreto necesitmos hacer la ecuación: nº de alojamientos de airbnb / nº viviendas para cada barrio. Los datos de nº de viviendas por barrio los tenemos en viviendas_barrios_donostia.csv en la columna `total`. Tenemos que pasar esos datos a la tabla de datos de `barrios_donostia`. (ojo: puedes meter esos datos en Carto "a mano". Son sólo 18 valores). 
 
-**Diagrama de barras**  
+Primero tenemos que añadir al mapa de carto la base de `datos viviendas_barrios_donostia`.
+
+Usaremos el siguiente script (un _join_) para unir ambas tablas:
+
+`UPDATE barrios_donostia SET viviendas_join = viviendas_barrios_donostia.total `FROM viviendas_barrios_donostia WHERE barrios_donostia.bar_ds_o = viviendas_barrios_donostia.barrios`
+
+que traducido a lenguaje común significa: actualiza (UPDATE) la tabla `barrios_donostia` y pon (SET) el número de viviendas por barrio de la tabla `viviendas_barrios_donostia` (el nombre de la columna es `total`) (FROM) en las filas donde coincidan la columna `bar_ds_o` (nombre del barrio) de un archivo con la columna `barrios` de otro (WHERE).
+
+De este modo tendremos los datos de viviendas por barrio en la tabla de contornos de barrios.
+
+Manual: para _join_: https://carto.com/academy/courses/sql-postgis/joining-data
+
+Luego calcular el porcentaje con otro script que divide una columna por otra (nº de alojamientos de airbnb / nº viviendas para cada barrio). Antes de esta operación hay que crear la coluna `percent_turisticas`:
+
+`UPDATE barrios_donostia SET percent_turisticas = alojamientos * 100 / viviendas`
+
+Esto es, en la tabla de los contornos de los barrios mete en la recién creada columna percent_turisticas el resultado de dividir el número de viviendas por el total de viviendas en ese barrio viviendas.
+
+Ya solo nos queda hacer el mapa de cloropletas utilizando la variable `percent_turistica`.
+
+Nota: tanto el contar puntos en polígonos como unir tablas con una variable en común se puede hacer ahora desde la interfaz gráfica de Carto.com:
+
+**Gráfico de barras**  
+
+Con los datos que hemos calculado en Carto podemos descargarlos y utilizar cualquier programa de hojas de cálculo para generar un gráfico de barras.
+
+En Carto: ve a modo Data view (tabla) de la capa `barrios_donostia` y en el menú Edit > Export Layer y descarga la capa como .csv. 
 
 ## ¿Cómo está repartida la propiedad de los pisos de Airbnb?
 
