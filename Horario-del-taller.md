@@ -9,7 +9,7 @@
    + De los talleristas. 2 tuits: quién eres y ¿Qué te ha motivado a apuntarte al taller? ¿Alguna idea o visualización en concreto que te gustaría desarrollar durante el taller?
 + **Sobre visualización de datos y mapas** 1h30
    + Algo de teoría. Pasos para generar visualización
-   + Algunas herramientas: Openrefine, Pivot tables en Google Drive, Carto.com.
+   + [Algunas herramientas: Openrefine, Pivot tables en Google Drive, Carto.com](https://github.com/montera34/airbnbeuskadi/wiki/Ejercicios#primer-d%C3%ADa-3-de-abril).
 + **Fairbnb**. Por Sito Veracruz. 1h
 
 ## Día 2. Martes 4 de abril
