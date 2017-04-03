@@ -3,7 +3,7 @@
 
 ## Día 1: lunes 3 de abril
 
-+ **Presentaciones** 30min
++ **Presentaciones** 30min [descarga diapositivas en pdf](https://github.com/montera34/airbnbeuskadi/raw/master/170403_visiualizacion-datos_airbnb-donostia_hirikilabs_v1.pdf)
    + Del taller. Qué vamos a hacer.
    + De Montera34. Quiénes somos. Qué hacemos.
    + De los talleristas. 2 tuits: quién eres y ¿Qué te ha motivado a apuntarte al taller? ¿Alguna idea o visualización en concreto que te gustaría desarrollar durante el taller?
