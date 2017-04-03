@@ -13,8 +13,7 @@
 + **Fairbnb**. Por Sito Veracruz. 1h
 
 ## Día 2. Martes 4 de abril
-+ Taller de análisis y visualización colectivo de datos.
-
++ Taller de análisis y visualización colectivo de datos. Encontrar respuesta a las [preguntas planteadas](https://github.com/montera34/airbnbeuskadi/wiki/Ejercicios).
 
 ## Día 3. Miércoles 5 de abril
-+ Taller de análisis y visualización colectivo de datos.
++ Taller de análisis y visualización colectivo de datos. Encontrar respuesta a las [preguntas planteadas](https://github.com/montera34/airbnbeuskadi/wiki/Ejercicios).
