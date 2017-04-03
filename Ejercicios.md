@@ -7,6 +7,29 @@ El procedimiento para dar respuesta a las preguntas es el mismo en todos los cas
 3. Qué herramientas uso para preparar los datos y producir la visualización. Qué pasos debo seguir
 4. Qué herramientas uso para producir la visualización. Qué pasos debo seguir
 
+## Primer día (3 de abril)
+
+**Ejercicios Pivot Tables**  
+Responder al menos a una de las siguientes cuestiones usando Pivot Tables.
+
+Todas las preguntas se pueden responder usando los [datos de Donosti de Insideairbnb](https://github.com/montera34/airbnbeuskadi/blob/master/data/listings_donostia_simple.csv). Podéis consultar también [la leyenda](https://github.com/montera34/airbnbeuskadi/blob/master/data/listings_legend.md) para entender el archivo de datos.
+
+Archivo de trabajo: https://docs.google.com/spreadsheets/d/1KtfJ5B-AEQrSEG3AtYQt_H3w9i8ZL1causfNtmp_ae4/edit#gid=784880987
+
++ Calcular el número de alojamientos y plazas que tiene anunciadas cada usuario.
++ Clasifica los alojamientos por tipo (vivienda completa, hablitación...) y obtén los porcentajes con respecto al total.
++ Obtén número de alojamientos por código postal.
++ Ordenar los alojamientos por precio. Calcular cuántas hay con cada precio.
++ Clasificar los alojamientos por los días que se alquilan al año.
++ Clasificar los alojamientos por la actividad que tienen.
++ Calcular los alojamientos que tienen licencia y qué porcentaje supone del total.
++ Cuántos usuarios que alquilan pisos en Donosti no son de Donosti
++ Clasificar las viviendas por número de baños
++ Calcular cuántas viviendas se alquilan más de una semana, más de un mes, más de 6 meses.
+
+
+
+## Segundo y tercer día (4 y 5 de abril)
 **Índice de preguntas**  
 [¿Cómo se concentra la oferta por barrios de Airbnb?](https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFC%C3%B3mo-se-concentra-la-oferta-por-barrios-de-Airbnb%3F). Dificultad *ALTA*  
 [¿Cómo está repartida la propiedad de los pisos de Airbnb?](https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFC%C3%B3mo-est%C3%A1-repartida-la-propiedad-de-los-pisos-de-Airbnb%3F). Dificultad *FÁCIL*  
