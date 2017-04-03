@@ -9,6 +9,14 @@ El procedimiento para dar respuesta a las preguntas es el mismo en todos los cas
 
 ## Primer día (3 de abril)
 
+**Ejercicio limpiar datos con Open Refine** 
+
+1. Descarga repositorio https://github.com/montera34/airbnbeuskadi/ (con git o descarga el zip)
+2. Descomprime archivo /data/original/listings_euskadi.csv.gz
+3. Descarga Open Refine http://openrefine.org/download.html
+4. Instala Open Refine
+5. Limpia, fija y da esplendor.
+
 **Ejercicios Pivot Tables**  
 Responder al menos a una de las siguientes cuestiones usando Pivot Tables.
 
