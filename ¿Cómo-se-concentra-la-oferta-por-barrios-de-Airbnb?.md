@@ -111,9 +111,9 @@ Tienes que unir los datos incluidos en dos tablas diferentes: la tabla de `barri
 3. Selecciona la opción "Column join. Merge two datasets based on a shared value (ex. ISO codes in both datasets)".
 ![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/03/merge-datasets-carto_1.png)
 4.  A la izquierda selecciona `barrios_donostia` y la variable `bar_ds_o` (que contiene el nombre de los barrios) y a la derecha la tabla "viviendas_barrios_donostia" y la variable `barrios`. Click en "next".
-![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/03/merge-datasets-carto_5.png)
+![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/04/merge-datasets-carto_5.png)
 5. Selecciona las variables de ambas tablas que quieras incluir. De la izquierda todas, y de la derecha todas menos "barrios" ya que si la incluyes estarías duplicando el nombre del barrio. CLick en "merge data sets".
-![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/03/merge-datasets-carto_6.png)
+![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/04/merge-datasets-carto_6.png)
 6. Renombra la tabla para saber lo que inclute: barrios_donostia_viviendas_airbnb_normales
 
 
