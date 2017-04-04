@@ -3,7 +3,7 @@
 # 1 Qué análisis o visualización responde a la pregunta
 
 Dos análisis complementarios:
-+ Un mapa en el que se vean os contornos de los barrios y los pisos de Airbnb representados por puntos. Las áreas pueden tener con un código de color que indique la cantidad de pisos de Airbnb en esa zona o la proporción de viviendas de Airbnb respecto del total. Esta segunda opción, la proporcionalidad, es más indicada para un [mapa de cloropletas](https://es.wikipedia.org/wiki/Mapa_coropl%C3%A9tico).
++ Un mapa en el que se vean os contornos de los barrios y los pisos de Airbnb representados por puntos. Las áreas pueden tener con un código de color que indique la cantidad de pisos de Airbnb en esa zona o la proporción de viviendas de Airbnb respecto del total. Esta segunda opción, la proporcionalidad, es más indicada para un [mapa de coropletas](https://es.wikipedia.org/wiki/Mapa_coropl%C3%A9tico).
 + Un diagrama de barras de la cantidad de pisos airbnb por barrio.
 
 Referencias: [Airbnb vs Berlin](http://airbnbvsberlin.com)
@@ -37,7 +37,7 @@ Este archivo contendrá todos los barrios de Euskadi. Se puede editar la tabla a
 
 # 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
 
-## Mapa de cloropletas 1: número de puntos en cada región  
+## Mapa de coropletas 1: número de puntos en cada región  
 
 Para producir el mapa usaremos Carto.com. Si no lo hemos hecho ya, añadimos a nuestro listado de datasets los datos que necesitamos: el archivos ZIP con los contornos de los barrios y el CSV con los alojamientos de Airbnb. A continuación creamos un mapa y le añadimos cada uno de los dataset como capa.
 
@@ -71,9 +71,9 @@ Extra: para calcular el número de plazas (la variable `accommodates`) seguiremo
 Se pueden contar puntos en polígonos con QGIS. USa la opción que encontrarás en el menú: Processing Toolbox -> QGIS Geoalgorithms -> Vector. Instrucciones: http://gis.stackexchange.com/questions/213186/how-to-count-points-in-polygons-with-qgis#213193
 
 --
-Manual en youtube para hace mapa de cloropletas a partir de puntos y regiones en Carto: https://youtu.be/ULZE7pUW4y4 
+Manual en youtube para hace mapa de coropletas a partir de puntos y regiones en Carto: https://youtu.be/ULZE7pUW4y4 
 
-## Mapa de cloropletas 2: proporción de pisos por barrio**
+## Mapa de coropletas 2: proporción de pisos por barrio**
 
 Para hacer este paso necesitamos unir información que está en diferentes archivos. En concreto necesitmos hacer la ecuación: nº de alojamientos de airbnb / nº viviendas para cada barrio. Los datos de nº de viviendas por barrio los tenemos en viviendas_barrios_donostia.csv en la columna `total`. Tenemos que pasar esos datos a la tabla de datos de `barrios_donostia`. (ojo: puedes meter esos datos en Carto "a mano". Son sólo 18 valores). 
 
@@ -93,9 +93,9 @@ Luego calcular el porcentaje con otro script que divide una columna por otra (n�
 
 `UPDATE barrios_donostia SET percent_turisticas = alojamientos * 100 / viviendas`
 
-Esto es, en la tabla de los contornos de los barrios mete en la recién creada columna percent_turisticas el resultado de dividir el número de viviendas por el total de viviendas en ese barrio viviendas.
+Esto es, en la tabla de los contornos de los barrios mete en la recién creada columna percent_turisticas el resultado de dividir el número de viviendas por el total de viviendas en ese barrio viviendas. Multiplica por 100 para obtener el porcentaje.
 
-Ya solo nos queda hacer el mapa de cloropletas utilizando la variable `percent_turistica`.
+Ya solo nos queda hacer el mapa de coropletas utilizando la variable `percent_turistica`.
 
 Nota: tanto el contar puntos en polígonos como unir tablas con una variable en común se puede hacer ahora desde la interfaz gráfica de Carto.com:
 
