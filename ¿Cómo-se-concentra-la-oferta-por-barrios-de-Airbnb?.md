@@ -59,9 +59,14 @@ Este modo utiliza la interfaz gráfica de Carto.com.
 
 1. Entra en el modo dataview del archivo de contornos de barrios de Donostia.
 2. Haz click en el icono "merge datasets" de abajo a la derecha.
+![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/03/merge-datasets-carto_0.png)
 3. Selecciona la opción "Spatial join. Measure the number of intesecting records between two datasets (ex. count point inside polygons)".
+![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/03/merge-datasets-carto_1.png)
 4. A la izquierda tendrás la base de datos de los barrios de Donostia (activa todos los campos). A la derecha selecciona la base de datos de los puntos, en nuestro caso `listings_donostia_simple`. Selecciona la opción "COUNT" de abajo.
-5. Click en "Merge datasets". La columna "intersect_count" de la nueva base de datos creada, voila, `barrios_donostia_merge` tiene el número de alojamientos en cada barrio.
+![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/03/merge-datasets-carto_2.png)
+5. Click en "Merge datasets". La columna "intersect_count" de la nueva base de datos creada, voila, `barrios_donostia_merge` tiene el número de alojamientos en cada barrio. 
+![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/03/merge-datasets-carto_4.png)
+Puedes cambiar el nombre de la columna por "viviendas_airbnb" o el nombre que quieras, para saber lo que contiene.
 
 Extra: para calcular el número de plazas (la variable `accommodates`) seguiremos el mismo proceso pero en el paso 4. seleccionaremos la variable `accommodates` y la opción "SUM" para que sume todas las plazas que hay en esos alojamientos.
 
@@ -70,7 +75,7 @@ Extra: para calcular el número de plazas (la variable `accommodates`) seguiremo
 
 Se pueden contar puntos en polígonos con QGIS. USa la opción que encontrarás en el menú: Processing Toolbox -> QGIS Geoalgorithms -> Vector. Instrucciones: http://gis.stackexchange.com/questions/213186/how-to-count-points-in-polygons-with-qgis#213193
 
---
+-----
 Manual en youtube para hace mapa de coropletas a partir de puntos y regiones en Carto: https://youtu.be/ULZE7pUW4y4 
 
 ## Mapa de coropletas 2: proporción de pisos por barrio**
