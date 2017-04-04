@@ -38,7 +38,11 @@ Este archivo contendrá todos los barrios de Euskadi. Se puede editar la tabla a
 ### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
 
 **Mapa de cloropletas 1: número de puntos en cada región**  
+
 Para producir el mapa usaremos Carto.com. Si no lo hemos hecho ya, añadimos a nuestro listado de datasets los datos que necesitamos: el archivos ZIP con los contornos de los barrios y el CSV con los alojamientos de Airbnb. A continuación creamos un mapa y le añadimos cada uno de los dataset como capa.
+
+_Modo script (Carto.com)_
+Este modo requiere ejecutar comandos en SQL para unir los datos desde Carto.com.
 
 Crea la columna `alojamientos` en la tabla de los contornos `barrios-donostia`, ponla como valor numérico y se ejecuta este el script de SQL desde la capa `barrios-donostia`:
 
@@ -48,6 +52,22 @@ Donde `barrios-donostia` son los contornos y `listings_donostia_simple` los punt
 
 Este script de SQL llenará la columna `alojamientos` con  el número de puntos que haya en cada contorno. Si visitas de nuevo la tabla de datos `barrios_donostia` podrás ver lo datos que hay en la columna `alojamientos`. Nota: insideairbnb a veces posiciona los puntos en el mar (y por tanto fuera de la zona delimitada como barrio) por lo tanto el número total de puntos será algo menor que el total de alojamientos listados en airbnb.
 
+_Modo interfaz gráfica (Carto.com)_
+Este modo utiliza la interfaz gráfica de Carto.com.
+
+1. Entra en el modo dataview del archivo de contornos de barrios de Donostia.
+2. Haz click en el icono "merge datasets" de abajo a la derecha.
+3. Selecciona la opción "Spatial join. Measure the number of intesecting records between two datasets (ex. count point inside polygons)".
+4. A la izquierda tendrás la base de datos de los barrios de Donostia (activa todos los campos). A la derecha selecciona la base de datos de los puntos, en nuestro caso `listings_donostia_simple`. Selecciona la opción "COUNT" de abajo.
+5. Click en "Merge datasets". La columna "intersect_count" de la nueva base de datos creada, voila, `barrios_donostia_merge` tiene el número de alojamientos en cada barrio.
+
+Extra: para calcular el número de plazas (la variable `accommodates`) seguiremos el mismo proceso pero en el paso 4. seleccionaremos la variable `accommodates` y la opción "SUM" para que sume todas las plazas que hay en esos alojamientos.
+
+
+_Modo interfaz gráfica (QGIS)_
+Se pueden contar puntos en polígonos con QGIS. USa la opción que encontrarás en el menú: Processing Toolbox -> QGIS Geoalgorithms -> Vector. Instrucciones: http://gis.stackexchange.com/questions/213186/how-to-count-points-in-polygons-with-qgis#213193
+
+--
 Manual en youtube para hace mapa de cloropletas a partir de puntos y regiones en Carto: https://youtu.be/ULZE7pUW4y4 
 
 **Mapa de cloropletas 2: proporción de pisos por barrio**
