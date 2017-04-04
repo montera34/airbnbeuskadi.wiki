@@ -38,6 +38,7 @@ Utiliza este script para seleccionar solo los usuarios con estas `host_id` (de l
 `SELECT * FROM listings_donostia_simple WHERE host_id IN  ('15707672','98419892','3952766','5254782','4614604','790667','12954077','13367653','6598471','25039584')`
 
 **Cómo hacer el mapa**
+
 Colorea con un mapa de categorías, siendo la categoría `host_id`.
 
 
