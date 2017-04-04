@@ -1,6 +1,6 @@
 **Dificultad**: *ALTA*
 
-### 1 Qué análisis o visualización responde a la pregunta
+# 1 Qué análisis o visualización responde a la pregunta
 
 Dos análisis complementarios:
 + Un mapa en el que se vean os contornos de los barrios y los pisos de Airbnb representados por puntos. Las áreas pueden tener con un código de color que indique la cantidad de pisos de Airbnb en esa zona o la proporción de viviendas de Airbnb respecto del total. Esta segunda opción, la proporcionalidad, es más indicada para un [mapa de cloropletas](https://es.wikipedia.org/wiki/Mapa_coropl%C3%A9tico).
@@ -8,7 +8,7 @@ Dos análisis complementarios:
 
 Referencias: [Airbnb vs Berlin](http://airbnbvsberlin.com)
 
-### 2 Qué datos necesito y dónde los encuentro
+# 2 Qué datos necesito y dónde los encuentro
 
 + Listado de alojamientos de Airbnb geolocaliados (con latitud y longitud). [/data/listings_donostia_simple.csv](https://raw.githubusercontent.com/montera34/airbnbeuskadi/master/data/listings_donostia_simple.csv)
 + Contorno de barrios. https://github.com/montera34/airbnbeuskadi/blob/master/data/original/BARRIOS_EUSTAT_5000_ETRS89.zip
@@ -19,7 +19,7 @@ Con estos datos podremos calcular:
 Para la proporción de viviendas de Airbnb respecto del total:
 + [Número de viviendas por barrio](http://opendata.euskadi.eus/catalogo/-/viviendas-de-la-c-a-de-euskadi-por-barrios-de-los-municipios-de-mas-de-10-000-habitantes-segun-tipo-y-caracteristicas-de-las-viviendas-familiares-principales/). Viviendas de la C.A. de Euskadi por barrios de los municipios de más de 10.000 habitantes. Los datos en limpios en .csv utilizable: [/data/viviendas-barrios-donostia.csv](https://raw.githubusercontent.com/montera34/airbnbeuskadi/master/data/viviendas-barrios-donostia.csv)
 
-### 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
+# 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
 
 **Número de pisos Airbnb por barrio**  
 Los datos disponibles de Airbnb no están segmentados por barrio. Para calcular el número de alojamienos por barrio vamos a usar Carto (como método alternativo podemos usar QGIS).
@@ -35,13 +35,14 @@ Por último hay que comprimir los archivos generados en un ZIP [/data/BARRIOS_EU
 
 Este archivo contendrá todos los barrios de Euskadi. Se puede editar la tabla asociada a esa capa en QGIS [a completar explicación] y quitar todos los barrios que no nos interesen para dejar solamente los barrios de Donostia. El archivo con solo los barrios de Donostia puedes descargarlo aquí [/data/barrios-donostia.zip](https://github.com/montera34/airbnbeuskadi/raw/master/data/barrios-donostia.zip).
 
-### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
+# 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
 
-**Mapa de cloropletas 1: número de puntos en cada región**  
+## Mapa de cloropletas 1: número de puntos en cada región  
 
 Para producir el mapa usaremos Carto.com. Si no lo hemos hecho ya, añadimos a nuestro listado de datasets los datos que necesitamos: el archivos ZIP con los contornos de los barrios y el CSV con los alojamientos de Airbnb. A continuación creamos un mapa y le añadimos cada uno de los dataset como capa.
 
-_Modo script (Carto.com)_
+### Modo script (Carto.com)
+
 Este modo requiere ejecutar comandos en SQL para unir los datos desde Carto.com.
 
 Crea la columna `alojamientos` en la tabla de los contornos `barrios-donostia`, ponla como valor numérico y se ejecuta este el script de SQL desde la capa `barrios-donostia`:
@@ -52,7 +53,8 @@ Donde `barrios-donostia` son los contornos y `listings_donostia_simple` los punt
 
 Este script de SQL llenará la columna `alojamientos` con  el número de puntos que haya en cada contorno. Si visitas de nuevo la tabla de datos `barrios_donostia` podrás ver lo datos que hay en la columna `alojamientos`. Nota: insideairbnb a veces posiciona los puntos en el mar (y por tanto fuera de la zona delimitada como barrio) por lo tanto el número total de puntos será algo menor que el total de alojamientos listados en airbnb.
 
-_Modo interfaz gráfica (Carto.com)_
+### Modo interfaz gráfica (Carto.com)
+
 Este modo utiliza la interfaz gráfica de Carto.com.
 
 1. Entra en el modo dataview del archivo de contornos de barrios de Donostia.
@@ -64,13 +66,14 @@ Este modo utiliza la interfaz gráfica de Carto.com.
 Extra: para calcular el número de plazas (la variable `accommodates`) seguiremos el mismo proceso pero en el paso 4. seleccionaremos la variable `accommodates` y la opción "SUM" para que sume todas las plazas que hay en esos alojamientos.
 
 
-_Modo interfaz gráfica (QGIS)_
+### Modo interfaz gráfica (QGIS)
+
 Se pueden contar puntos en polígonos con QGIS. USa la opción que encontrarás en el menú: Processing Toolbox -> QGIS Geoalgorithms -> Vector. Instrucciones: http://gis.stackexchange.com/questions/213186/how-to-count-points-in-polygons-with-qgis#213193
 
 --
 Manual en youtube para hace mapa de cloropletas a partir de puntos y regiones en Carto: https://youtu.be/ULZE7pUW4y4 
 
-**Mapa de cloropletas 2: proporción de pisos por barrio**
+## Mapa de cloropletas 2: proporción de pisos por barrio**
 
 Para hacer este paso necesitamos unir información que está en diferentes archivos. En concreto necesitmos hacer la ecuación: nº de alojamientos de airbnb / nº viviendas para cada barrio. Los datos de nº de viviendas por barrio los tenemos en viviendas_barrios_donostia.csv en la columna `total`. Tenemos que pasar esos datos a la tabla de datos de `barrios_donostia`. (ojo: puedes meter esos datos en Carto "a mano". Son sólo 18 valores). 
 
@@ -96,7 +99,7 @@ Ya solo nos queda hacer el mapa de cloropletas utilizando la variable `percent_t
 
 Nota: tanto el contar puntos en polígonos como unir tablas con una variable en común se puede hacer ahora desde la interfaz gráfica de Carto.com:
 
-**Gráfico de barras**  
+## Gráfico de barras  
 
 Con los datos que hemos calculado en Carto podemos descargarlos y utilizar cualquier programa de hojas de cálculo para generar un gráfico de barras.
 
