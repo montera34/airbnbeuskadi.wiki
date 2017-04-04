@@ -40,9 +40,9 @@ Este archivo contendrá todos los barrios de Euskadi. Se puede editar la tabla a
 
 # 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
 
-## Mapa de coropletas 1: número de puntos en cada región  
+## Número de puntos en cada barrio (polígono)
 
-Para producir el mapa usaremos Carto.com. Si no lo hemos hecho ya, añadimos a nuestro listado de datasets los datos que necesitamos: el archivos ZIP con los contornos de los barrios y el CSV con los alojamientos de Airbnb. A continuación creamos un mapa y le añadimos cada uno de los dataset como capa.
+Necesitamos calcular los puntos (alojamientos) de Airbnb en cada polígono (barrio).
 
 ### Modo script (Carto.com)
 
@@ -56,9 +56,28 @@ Donde `barrios-donostia` son los contornos y `listings_donostia_simple` los punt
 
 Este script de SQL llenará la columna `alojamientos` con  el número de puntos que haya en cada contorno. Si visitas de nuevo la tabla de datos `barrios_donostia` podrás ver lo datos que hay en la columna `alojamientos`. Nota: insideairbnb a veces posiciona los puntos en el mar (y por tanto fuera de la zona delimitada como barrio) por lo tanto el número total de puntos será algo menor que el total de alojamientos listados en airbnb.
 
-### Modo interfaz gráfica (Carto.com)
+### Modo Builder (Carto.com)
 
-Este modo utiliza la interfaz gráfica de Carto.com.
+Este modo utiliza la interfaz gráfica nueva de Carto.com.
+
+1. Sube a tus bases de datos los archivos: `barrios-donsotia.zip` y `listings_donostia_simple.csv`
+2. Crea un mapa y añade como capas `barrios-donsotia` y `listings_donostia_simple`
+3. Sitúate en la capa `barrios-donsotia` y ve a "Analysis". Añade "add" nuevo análisis.
+4. Selecciona el modo "Intersect second layer. Intersect with a second layer and calculate aggregations on the fly".
+5. En el menú desplegado debes tener: 
+Aggregate intersection: Base layer - barrios_donostia; Intersect Layer - listings_donostia_simple
+Measure by: Operation - COUNT.
+6. Click en "Apply". Eso generará una nueva columna en la base de datos llamada "count_values". 
+7. Entra en el modo tabla y cambia el nombre de la columna. Llámala "alojamientos_airbnb".
+
+
+Extra: 8. Puedes repetir el paso 5 pero ahora para usando COUNT y seleccionando la variable "accomodates" (plazas) para que sume todas las plazas por barrio: Measure by: Operation - sum(accommodates). Generará la columna "sum_accommodates". Para hacer esto tienen que añadir otro análisis.
+
+
+
+### Modo Editor(Carto.com)
+
+Este modo utiliza la interfaz gráfica antigua de Carto.com. Algunos usuarios antiguos aún no tienen el modo "Builder".
 
 1. Entra en el modo dataview del archivo de contornos de barrios de Donostia `barrios_donostia`.
 2. Haz click en el icono "merge datasets" de abajo a la derecha.
