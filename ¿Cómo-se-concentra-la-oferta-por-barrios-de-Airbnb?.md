@@ -5,6 +5,7 @@
 Dos análisis complementarios:
 + Un mapa en el que se vean os contornos de los barrios y los pisos de Airbnb representados por puntos. Las áreas pueden tener con un código de color que indique la cantidad de pisos de Airbnb en esa zona o la proporción de viviendas de Airbnb respecto del total. Esta segunda opción, la proporcionalidad, es más indicada para un [mapa de coropletas](https://es.wikipedia.org/wiki/Mapa_coropl%C3%A9tico).
 + Un diagrama de barras de la cantidad de pisos airbnb por barrio.
++ Una tabla con los usuarios.
 
 Referencias: [Airbnb vs Berlin](http://airbnbvsberlin.com)
 
