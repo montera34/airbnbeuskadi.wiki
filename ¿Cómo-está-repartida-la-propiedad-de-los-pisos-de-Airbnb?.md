@@ -31,4 +31,3 @@ Para los gráficos de barras puedes usar cualquier programa: LibreOffice, Google
 
 ## Mapa de puntos
 Vamos a utilizar un mapa de puntos en Carto.com.
-En un mismo mapa añadimos 
