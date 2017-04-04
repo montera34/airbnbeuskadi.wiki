@@ -57,7 +57,7 @@ Este script de SQL llenará la columna `alojamientos` con  el número de puntos 
 
 Este modo utiliza la interfaz gráfica de Carto.com.
 
-1. Entra en el modo dataview del archivo de contornos de barrios de Donostia.
+1. Entra en el modo dataview del archivo de contornos de barrios de Donostia `barrios_donostia`.
 2. Haz click en el icono "merge datasets" de abajo a la derecha.
 ![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/03/merge-datasets-carto_0.png)
 3. Selecciona la opción "Spatial join. Measure the number of intesecting records between two datasets (ex. count point inside polygons)".
@@ -78,11 +78,17 @@ Se pueden contar puntos en polígonos con QGIS. USa la opción que encontrarás 
 -----
 Manual en youtube para hace mapa de coropletas a partir de puntos y regiones en Carto: https://youtu.be/ULZE7pUW4y4 
 
-## Mapa de coropletas 2: proporción de pisos por barrio**
+## Proporción de pisos por barrio 2
 
-Para hacer este paso necesitamos unir información que está en diferentes archivos. En concreto necesitmos hacer la ecuación: nº de alojamientos de airbnb / nº viviendas para cada barrio. Los datos de nº de viviendas por barrio los tenemos en viviendas_barrios_donostia.csv en la columna `total`. Tenemos que pasar esos datos a la tabla de datos de `barrios_donostia`. (ojo: puedes meter esos datos en Carto "a mano". Son sólo 18 valores). 
+Para hacer este paso necesitamos unir información que está en diferentes archivos. En concreto necesitamos hacer la ecuación: nº de alojamientos de airbnb / nº viviendas para cada barrio. Los datos de nº de viviendas por barrio los tenemos en viviendas_barrios_donostia.csv en la columna `total`. Tenemos que pasar esos datos a la tabla de datos de `barrios_donostia`. 
 
-Primero tenemos que añadir al mapa de carto la base de `datos viviendas_barrios_donostia`.
+### Modo manual
+Puedes meter esos datos en Carto "a mano" en la tabla de valores. Añade columna y edita todos los campos. Copia pega. Son sólo 18 valores. 
+
+Luego tienes que calcular "alojamientos * 100 / viviendas" para cada barrio. Puedes hacerlo en tabla aparte y subir los datos uno a uno para cada barrio.
+
+### Modo script (Carto.com)
+Primero tenemos que añadir al mapa de carto la base de datos `viviendas_barrios_donostia`. Esta base de datos contiene el número de viviendas por barrio.
 
 Usaremos el siguiente script (un _join_) para unir ambas tablas:
 
@@ -92,9 +98,26 @@ que traducido a lenguaje común significa: actualiza (UPDATE) la tabla `barrios_
 
 De este modo tendremos los datos de viviendas por barrio en la tabla de contornos de barrios.
 
+---
 Manual: para _join_: https://carto.com/academy/courses/sql-postgis/joining-data
 
-Luego calcular el porcentaje con otro script que divide una columna por otra (nº de alojamientos de airbnb / nº viviendas para cada barrio). Antes de esta operación hay que crear la coluna `percent_turisticas`:
+### Modo interfaz gráfica (Carto.com) 
+
+Tienes que unir los datos incluidos en dos tablas diferentes: la tabla de `barrios_donostia` con el número de viviendas por barrio de la tabla `viviendas_barrios_donostia`.
+
+1. Entra en el modo dataview del archivo de contornos de barrios de Donostia.
+2. Haz click en el icono "merge datasets" de abajo a la derecha.
+![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/03/merge-datasets-carto_0.png)
+3. Selecciona la opción "Column join. Merge two datasets based on a shared value (ex. ISO codes in both datasets)".
+![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/03/merge-datasets-carto_1.png)
+4.  A la izquierda selecciona `barrios_donostia` y la variable `bar_ds_o` (que contiene el nombre de los barrios) y a la derecha la tabla "viviendas_barrios_donostia" y la variable `barrios`. Click en "next".
+5. Selecciona las variables de ambas tablas que quieras incluir. De la izquierda todas, y de la derecha todas menos "barrios" ya que si la incluyes estarías duplicando el nombre del barrio.
+6. Renombra la tabla para saber lo que inclute: barrios_donostia_viviendas_airbnb_normales
+
+
+## Calcula porcentaje de alojamientos de Airbnb por el total de viviendas
+
+Luego nos queda calcular el porcentaje con otro script que divide una columna por otra (nº de alojamientos de airbnb / nº viviendas para cada barrio). Antes de esta operación hay que crear la coluna `percent_turisticas`:
 
 `UPDATE barrios_donostia SET percent_turisticas = alojamientos * 100 / viviendas`
 
@@ -102,7 +125,10 @@ Esto es, en la tabla de los contornos de los barrios mete en la recién creada c
 
 Ya solo nos queda hacer el mapa de coropletas utilizando la variable `percent_turistica`.
 
-Nota: tanto el contar puntos en polígonos como unir tablas con una variable en común se puede hacer ahora desde la interfaz gráfica de Carto.com:
+
+## Mapa de coropletas 3 
+
+Ya solo nos queda hacer el mapa de coropletas utilizando la variable `percent_turistica`.
 
 ## Gráfico de barras  
 
