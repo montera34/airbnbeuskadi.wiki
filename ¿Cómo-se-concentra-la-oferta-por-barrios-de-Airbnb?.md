@@ -151,20 +151,9 @@ Tienes que unir los datos incluidos en dos tablas diferentes: la tabla de `barri
 ![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/04/merge-datasets-carto_6.png)
 6. Renombra la tabla para saber lo que inclute: barrios_donostia_viviendas_airbnb_normales
 
-## Calcula porcentaje de alojamientos de Airbnb por el total de viviendas
-
-Luego nos queda calcular el porcentaje con otro script que divide una columna por otra (nº de alojamientos de airbnb / nº viviendas para cada barrio). Antes de esta operación hay que crear la coluna `percent_turisticas`:
-
-`UPDATE barrios_donostia SET percent_turisticas = alojamientos * 100 / viviendas`
-
-Esto es, en la tabla de los contornos de los barrios mete en la recién creada columna percent_turisticas el resultado de dividir el número de viviendas por el total de viviendas en ese barrio viviendas. Multiplica por 100 para obtener el porcentaje.
-
-Ya solo nos queda hacer el mapa de coropletas utilizando la variable `percent_turistica`.
-
-
 ## Mapa de coropletas 3 
 
-Ya solo nos queda hacer el mapa de coropletas utilizando la variable `percent_turistica`.
+Ya solo nos queda hacer el mapa de coropletas utilizando la variable `percent_turistica`. Fácil.
 
 ## Gráfico de barras  
 
