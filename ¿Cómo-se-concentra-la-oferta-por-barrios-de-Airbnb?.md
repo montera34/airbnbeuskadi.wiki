@@ -105,11 +105,16 @@ Manual en youtube para hace mapa de coropletas a partir de puntos y regiones en 
 Para hacer este paso necesitamos unir información que está en diferentes archivos. En concreto necesitamos hacer la ecuación: nº de alojamientos de airbnb / nº viviendas para cada barrio. Los datos de nº de viviendas por barrio los tenemos en viviendas_barrios_donostia.csv en la columna `total`. Tenemos que pasar esos datos a la tabla de datos de `barrios_donostia`. 
 
 ### Modo manual
-Puedes meter esos datos en Carto "a mano" en la tabla de valores. Añade columna y edita todos los campos. Copia pega. Son sólo 18 valores. 
+Puedes meter esos datos en Carto "a mano" en la tabla de valores. Añade columna y edita todos los campos. Copia pega. Son sólo 18 valores. Fácil.
 
-Luego tienes que calcular "alojamientos * 100 / viviendas" para cada barrio. Puedes hacerlo en tabla aparte y subir los datos uno a uno para cada barrio.
+Pero más fácil todavía lo siguiente:
+1. Descarga la tabla generada en el anterior ejercicio en table. Es la tabla de contornos de barrios que ahora incluye los valores de alojamientos por barrio.
+2. Edita con un editor de hojas de cálculo y añade los valores a cada barrio de los datos de [/data/viviendas-barrios-donostia.csv](https://github.com/montera34/airbnbeuskadi/blob/master/data/viviendas-barrios-donostia.csv)
+3. Crea una columna `percent_turisticas` y haz el cálculo: 100 * `(viviendas airbnb / viviendas totales)` para calcular el porcentaje.
+4. Salva la tabla como .csv y súbela a carto.
 
 ### Modo script (Carto.com)
+**Junta dos tablas**
 Primero tenemos que añadir al mapa de carto la base de datos `viviendas_barrios_donostia`. Esta base de datos contiene el número de viviendas por barrio.
 
 Usaremos el siguiente script (un _join_) para unir ambas tablas:
@@ -120,10 +125,18 @@ que traducido a lenguaje común significa: actualiza (UPDATE) la tabla `barrios_
 
 De este modo tendremos los datos de viviendas por barrio en la tabla de contornos de barrios.
 
+**Calcula porcentaje de alojamientos de Airbnb por el total de viviendas**
+
+Luego nos queda calcular el porcentaje con otro script que divide una columna por otra (nº de alojamientos de airbnb / nº viviendas para cada barrio). Antes de esta operación hay que crear la coluna `percent_turisticas`:
+
+`UPDATE barrios_donostia SET percent_turisticas = alojamientos * 100 / viviendas`
+
+Esto es, en la tabla de los contornos de los barrios mete en la recién creada columna percent_turisticas el resultado de dividir el número de viviendas por el total de viviendas en ese barrio viviendas. Multiplica por 100 para obtener el porcentaje.
+
 ---
 Manual: para _join_: https://carto.com/academy/courses/sql-postgis/joining-data
 
-### Modo interfaz gráfica (Carto.com) 
+### Modo Builder (Carto.com) 
 
 Tienes que unir los datos incluidos en dos tablas diferentes: la tabla de `barrios_donostia` con el número de viviendas por barrio de la tabla `viviendas_barrios_donostia`.
 
@@ -137,7 +150,6 @@ Tienes que unir los datos incluidos en dos tablas diferentes: la tabla de `barri
 5. Selecciona las variables de ambas tablas que quieras incluir. De la izquierda todas, y de la derecha todas menos "barrios" ya que si la incluyes estarías duplicando el nombre del barrio. CLick en "merge data sets".
 ![merge-datasets-carto](https://montera34.com/wp-content/uploads/2017/04/merge-datasets-carto_6.png)
 6. Renombra la tabla para saber lo que inclute: barrios_donostia_viviendas_airbnb_normales
-
 
 ## Calcula porcentaje de alojamientos de Airbnb por el total de viviendas
 
