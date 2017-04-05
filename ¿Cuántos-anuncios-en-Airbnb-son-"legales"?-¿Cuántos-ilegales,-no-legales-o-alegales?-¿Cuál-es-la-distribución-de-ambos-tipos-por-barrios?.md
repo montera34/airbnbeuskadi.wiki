@@ -18,8 +18,9 @@ Variables requires_licence y license del archivo listings de Inside Airbnb.
 
 3.- Abrimos este archivo con una hoja de cálculo y mediante tablas dinámicas creamos la siguiente tabla:
 
-Filas. Agrupar por: withlicense
-Valores: CONTAR id
+**Filas:** Agrupar por: withlicense
+
+**Valores:** CONTAR id
 
 4.- Creamos un diagrama de barras incluyendo la información de la tabla dinámica, con una sola fila donde se muestran en un color el número de anuncios con número de registro y sin número registro.
 
