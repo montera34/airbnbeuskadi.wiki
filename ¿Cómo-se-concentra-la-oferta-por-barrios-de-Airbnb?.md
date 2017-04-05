@@ -134,6 +134,12 @@ Luego nos queda calcular el porcentaje con otro script que divide una columna po
 
 Esto es, en la tabla de los contornos de los barrios mete en la recién creada columna percent_turisticas el resultado de dividir el número de viviendas por el total de viviendas en ese barrio viviendas. Multiplica por 100 para obtener el porcentaje.
 
+Para evitar que salgan muchos decimales correr este script:
+
+`UPDATE barrios_donostia SET percent_turisticas = round( CAST(percent_turisticas as numeric), 2 )`
+
+Pasará de 0.124342983492 a 0.12.
+
 ---
 Manual: para _join_: https://carto.com/academy/courses/sql-postgis/joining-data
 
