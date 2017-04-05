@@ -22,7 +22,7 @@ Variables requires_licence y license del archivo listings de Inside Airbnb.
 
 **Valores:** CONTAR id
 
-4.- Creamos un diagrama de barras incluyendo la información de la tabla dinámica, con una sola fila donde se muestran en un color el número de anuncios con número de registro y sin número registro.
+4.- Creamos un diagrama de barras incluyendo la información de la tabla dinámica, con una sola fila donde se muestran en un color el número de anuncios con número de registro y en otro color sin número registro.
 
 5.- Creamos un mapa en carto.com. Subimos el archivo listings_donostia_simple.csv. En la pestaña **style** coloreamos los puntos _by value_. No nos hace la disticción porque los valores TRUE/FALSO son "boolean". Vemos el mapa en formato tabla, vamos a nuestra columna _withlicence_ y cambiamos **change data type** de "boolean" a "string". Volvemos al formato mapa y entramos en la pestaña **stylo** y coloreamos _by value_, ahora si logramos hacer la distincción entre los anuncios con número de registro y sin registro.
 
