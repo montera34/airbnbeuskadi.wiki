@@ -13,13 +13,16 @@
 Variables requires_licence y license del archivo listings de Inside Airbnb.
 
 1.- Descargamos la información sobre Euskadi extraída por Murray Cox en http://insideairbnb.com/euskadi/
-2.- Limpiamos los datos en openrefine y seleccionado los datos relativos a Donostia-San Sebastián. Este es el archivo limpio: https://github.com/montera34/airbnbeuskadi/blob/master/data/listings_donostia_simple.csv
+
+2.- Limpiamos los datos en **openrefine** y seleccionado los datos relativos a Donostia-San Sebastián. Este es el archivo limpio: https://github.com/montera34/airbnbeuskadi/blob/master/data/listings_donostia_simple.csv
+
 3.- Abrimos este archivo con una hoja de cálculo y mediante tablas dinámicas creamos la siguiente tabla:
+
 Filas. Agrupar por: withlicense
 Valores: CONTAR id
-4.- Creamos un diagrama de barras incluyendo la información de la tabla dinámica, con una sola fila donde se muestran en un color el número de anuncios con número de registro y sin registro.
-5.- Creamos un mapa en carto.com. Subimos el archivo listings_donostia_simple.csv. En style coloreamos los puntos "by value". No nos hace la disticción porque los valores TRUE/FALSO son "boolean". Vemos el mapa en formato tabla, vamos a nuestra columna "withlicence" y cambiamos el "change data type" de "boolean" a "string". Volvemos al formato mapa, entramos en la pestaña stylo y coloreamos "by value", ahora si logramos hacer la distincción entre los anuncios con número de registro y sin registro.
-6.- 
 
+4.- Creamos un diagrama de barras incluyendo la información de la tabla dinámica, con una sola fila donde se muestran en un color el número de anuncios con número de registro y sin número registro.
+
+5.- Creamos un mapa en carto.com. Subimos el archivo listings_donostia_simple.csv. En la pestaña **style** coloreamos los puntos _by value_. No nos hace la disticción porque los valores TRUE/FALSO son "boolean". Vemos el mapa en formato tabla, vamos a nuestra columna _withlicence_ y cambiamos **change data type** de "boolean" a "string". Volvemos al formato mapa y entramos en la pestaña **stylo** y coloreamos _by value_, ahora si logramos hacer la distincción entre los anuncios con número de registro y sin registro.
 
 ### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
