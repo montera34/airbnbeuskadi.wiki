@@ -22,7 +22,7 @@ Para la proporción de viviendas de Airbnb respecto del total:
 
 # 3 Qué herramientas uso para preparar los datos. Qué pasos debo seguir
 
-**Número de pisos Airbnb por barrio**  
+## Número de pisos Airbnb por barrio  
 Los datos disponibles de Airbnb no están segmentados por barrio. Para calcular el número de alojamienos por barrio necesitamos calcular cuantos puntos en cada polígono (barrio).
 
 Nota: los puntos de los alojamientos descargados por InsideAirbnb tienen una ubicación aproximada. Según su propia web: 
@@ -30,7 +30,7 @@ Nota: los puntos de los alojamientos descargados por InsideAirbnb tienen una ubi
 
 Opcional: Sin embargo los alojamientos sí que tienen asociado el código postal. Habría que hacer una tabla de equivalencia entre barrios y códigos postales. Con esta tabla podemos recorrer los registros de Inside Airbnb y añadir una columna que sea barrio. Esta unión de tablas puede ralizarse con QGIS.
 
-**Contorno de barrios**  
+## Contorno de barrios
 Para poder usar el shapefile de barios de Donostia - San Sebastián (ftp://ftp.geo.euskadi.eus/cartografia/Limites/Unidades_estadisticas/BARRIOS_EUSTAT_5000_ETRS89.zip) hace falta cambiar su sistema de proyección a "EPSG:25830 Name:ETRS89 / UTM zone 30N". Eso se puede hacer desde QGIS. Una vez se a añadido la capa, se hacé click sobre ella y botón derecho para acceder al menú "Set layer CRS". Una vez abierta esa ventana se filtra por "EPSG:25830" para encontrar y aplicar la proyección deseada.
 
 Ahora que tiene su proyección correcta aparecerá donde debe en el mapa (por defecto QGIS utiiza la proyección "EPSG:4326, WGS84". Ahora tenemos que salvar de nuevo la capa ("save as" con el botón derecho sobre el nombre de la capa) y salvarlo como "ESRI shapefile" seleccionando como CRS "EPSG:4326, WGS84").
