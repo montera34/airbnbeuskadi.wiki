@@ -56,19 +56,19 @@ _Tarde 18.00-20.00h_<br/>
 
 Evolución de las herramientas desarrolladas (2) para la obtención de datos de Airbnb. Dificultades, técnicas y trucos a la hora de atacar a las APIs de Airbnb y otras plataformas para obtener datos de cualquier parte del mundo.
 
-Ponente: Santi Espinosa ([saigesp.es](http://www.saigesp.es/)), programador especializado en obtención y visualización de datos, desarrollador del software que utiliza la Generalitat de Catalunya y el Ajuntament de Barcelona para el control de los pisos turísticos en internet.
+Ponente: **Santi Espinosa** ([saigesp.es](http://www.saigesp.es/)), programador especializado en obtención y visualización de datos, desarrollador del software que utiliza la Generalitat de Catalunya y el Ajuntament de Barcelona para el control de los pisos turísticos en internet.
 
 ## Terraferida. Estructura colectiva de análisis de datos
 
 Presentación de la asociación. Explicación del trabajo colectivo de análisis de datos. Proceso de obtención, tratamiento (programas y metodología utilizados) y difusión de la información.
 
-Ponente: Terraferida ([terraferida.cat](https://terraferida.cat/)). Asociación que cuestiona el consumo de territorio y se rebela contra el modelo económico basado en ocupar tierra fértil y valiosa.
+Ponente: **Terraferida** ([terraferida.cat](https://terraferida.cat/)). Asociación que cuestiona el consumo de territorio y se rebela contra el modelo económico basado en ocupar tierra fértil y valiosa.
 
 ## ¿Qué variables explican el grado de impacto de las viviendas de uso turístico sobre el mercado de alquiler residencial?
 
 Resumen: Aparture ha colaborado con la Hacienda de Gipuzkoa para diseñar un operativo que ha trazado con éxito a más de 600 contribuyentes de Donostia que no tributan sus ingresos provenientes del alquiler turístico. La intervención por parte de Hacienda en la práctica va a contribuir a que una parte significativa de la oferta actual de viviendas de uso turístico vuelva a su lugar natural, el mercado residencial. En Euskadi, tributando los ingresos como corresponde, sólo las viviendas de un segmento muy alto son capaces de mejorar el rendimiento del uso residencial. Según el Estudio de Impacto Fiscal presentado por Aparture en la Diputación de Gipuzkoa en marzo de este mismo año, sólo el 46% de las viviendas de uso turístico de Donostia serían rentables después de impuestos. Este mismo estudio en Bilbao, concluyó que sólo el 1% de las viviendas de uso turístico de Bilbao son rentables después de impuestos.
 
-Ponente: Asier Pereda, Presidente de Aparture ([Asociación de apartamentos turísticos de Euskadi](http://aparture.com/)). Co Fundador de The Rentals Collection y presidente de Aparture. The Rentals Collection es una empresa pionera en Euskadi integrando las plataformas en un modelo de empresa normalizado. The Rentals Collection es a su vez uno de los socios fundadores de Aparture, la asociación de viviendas de uso turístico de Euskadi. Aparture es una asociación con un fuerte carácter social que antepone el interés general sobre el sectorial para procurar un desarrollo sostenible del sector en colaboración con instituciones y asociaciones sectoriales del alojamiento. 
+Ponente: **Asier Pereda, Presidente de Aparture** ([Asociación de apartamentos turísticos de Euskadi](http://aparture.com/)). Co Fundador de The Rentals Collection y presidente de Aparture. The Rentals Collection es una empresa pionera en Euskadi integrando las plataformas en un modelo de empresa normalizado. The Rentals Collection es a su vez uno de los socios fundadores de Aparture, la asociación de viviendas de uso turístico de Euskadi. Aparture es una asociación con un fuerte carácter social que antepone el interés general sobre el sectorial para procurar un desarrollo sostenible del sector en colaboración con instituciones y asociaciones sectoriales del alojamiento. 
 
 
 
@@ -82,13 +82,13 @@ Ponente: Dinsairbnb ([dinsairbnb.cat](http://dinsairbnb.cat)).
 
 Resumen: ...
 
-Ponente: Álvaro Fierro ([cultumetria.com](http://cultumetria.com/)).
+Ponente: **Álvaro Fierro** ([cultumetria.com](http://cultumetria.com/)).
 
 ## Producción de análisis gráfico colaborativo sobre Airbnb en Donostia (Montera34).
 
 En abril estuvimos organizando el taller “El efecto Airbnb en datos” produjimos colaborativamente con los participantes [un informe online sobre el efecto de las viviendas turísticas en Donostia - San Sebastián](https://lab.montera34.com/airbnb/donostia/). Combinaba un acercamiento al análisis urbano, el aprendizaje de herramientas digitales para analizar y visualizar datos espaciales de forma colaborativa.
 
-Ponente: Montera34 [montera34.com](https://montera34.com). Es el colectivo de dos desde el que Alfonso y Pablo realizan sus proyectos de desarrollo web, visualización de datos, arte digital y herramientas de participación online.
+Ponente: **Montera34** ([montera34.com](https://montera34.com)). Es el colectivo de dos desde el que Alfonso y Pablo realizan sus proyectos de desarrollo web, visualización de datos, arte digital y herramientas de participación online.
 
 # Lugar
 
