@@ -64,11 +64,13 @@ Presentación de la asociación. Explicación del trabajo colectivo de análisis
 
 Ponente: Terraferida ([terraferida.cat](https://terraferida.cat/)). Asociación que cuestiona el consumo de territorio y se rebela contra el modelo económico basado en ocupar tierra fértil y valiosa.
 
-## Título pendiente
+## ¿Qué variables explican el grado de impacto de las viviendas de uso turístico sobre el mercado de alquiler residencial?
 
-Resumen: ...
+Resumen: Aparture ha colaborado con la Hacienda de Gipuzkoa para diseñar un operativo que ha trazado con éxito a más de 600 contribuyentes de Donostia que no tributan sus ingresos provenientes del alquiler turístico. La intervención por parte de Hacienda en la práctica va a contribuir a que una parte significativa de la oferta actual de viviendas de uso turístico vuelva a su lugar natural, el mercado residencial. En Euskadi, tributando los ingresos como corresponde, sólo las viviendas de un segmento muy alto son capaces de mejorar el rendimiento del uso residencial. Según el Estudio de Impacto Fiscal presentado por Aparture en la Diputación de Gipuzkoa en marzo de este mismo año, sólo el 46% de las viviendas de uso turístico de Donostia serían rentables después de impuestos. Este mismo estudio en Bilbao, concluyó que sólo el 1% de las viviendas de uso turístico de Bilbao son rentables después de impuestos.
 
-Ponente: Asier Pereda Benito. Presidente de Aparture ([Asociación de apartamentos turísticos de Euskadi](http://aparture.com/))
+Ponente: Asier Pereda, Presidente de Aparture ([Asociación de apartamentos turísticos de Euskadi](http://aparture.com/)). Co Fundador de The Rentals Collection y presidente de Aparture. The Rentals Collection es una empresa pionera en Euskadi integrando las plataformas en un modelo de empresa normalizado. The Rentals Collection es a su vez uno de los socios fundadores de Aparture, la asociación de viviendas de uso turístico de Euskadi. Aparture es una asociación con un fuerte carácter social que antepone el interés general sobre el sectorial para procurar un desarrollo sostenible del sector en colaboración con instituciones y asociaciones sectoriales del alojamiento. 
+
+
 
 ## Título pendiente
 
