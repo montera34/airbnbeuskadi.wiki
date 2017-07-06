@@ -1,23 +1,32 @@
-Esta página es para organizar las ponencias y taller de Efecto Airbnb.
 ![](https://lab.montera34.com/airbnb/images/efecto-airbnb-summerlab-01_p.png)
+
+Esta página es para organizar las ponencias y taller de Efecto Airbnb del Summerlab'17 en Donostia.
 
 Desde Montera34 estamos coordinando para los días 13 y 14 de julio el nodo de Data commons dentro del encuentro [Summerlab'17](https://www.tabakalera.eu/es/summerlab-iniciativas-ciudadanas-tecnologias-sociales) en Donostia que organiza Hirikilabs. Estará centrado en el efecto de Airbnb en Donostia pero también en aprender colaborativamente de diferentes experiencias que estudian el impacto de esta plataforma.
 
-Puedes encontrar más información sobre el proyecto consulta https://lab.montera34.com/airbnb/, pero esta página es la que más actualizaada mantendremos. 
+Puedes encontrar más información sobre el proyecto consulta https://lab.montera34.com/airbnb/, pero esta página es la que más actualizaada mantendremos.
 
 # Cronograma
 
 ## Jueves 13 julio 2017
 
-Mañana. 11.00h-14.00h
+_Mañana. 11.00h-14.00h_<br/>**Teoría. Ponencias y debate**
 
-**Teoría. Ponencias y debate**
++ Terraferida. Estructura colectiva de análisis de datos (Terraferida).
++ Data wars en Airbnb. Estrategias para la extracción de datos de Airbnb y otras plataformas (Santi Espinosa).
++ Dins Airbnb.
++ Aparture. Asociación de apartamentos turísticos de Euskadi
++ El impacto del turismo en el casco viejo  de bilbao mediante los modelos economía  colaborativa (Álvaro Fierro).
++ Producción de análisis gráfico colaborativo sobre Airbnb en Donostia (Montera34).
 
-Ponencias de 15-30 minutos.
+Tras las ponencias habrá turno de preguntas y debate.
 
-Tarde. 16.00-20.00h
+Si quieres participar como ponente, todavía estás a tiempo de presentar tu ponencia. [Escríbenos a través de este formulario](https://montera34.com/contacto/).
 
-**Taller**
+Ponencias de 15 minutos. [Más información sobre las ponencias más abajo](#Ponencias).
+
+
+_Tarde. 16.00-20.00h_<br/>**Taller**
 
 Introducción de metodología de trabajo colaborativa.
 
@@ -25,21 +34,22 @@ Producción temática por grupos.
 
 ## Viernes 14 julio 2017
 
-Mañana. 10.00h-14.00h
-
-Tarde. 16.00h-18.00h
-
+_Mañana. 10.00h-14.00h_<br/>
+_Tarde. 16.00h-18.00h_<br/>
 **Taller**
 
 Producción temática por grupos.
 
-Tarde 18.00-20.00h
+_Tarde 18.00-20.00h_<br/>
 **Presentación conclusiones** 
+
+***
+
 
 
 # Ponencias
 
-### Data wars en Airbnb. Estrategias para la extracción de datos de Airbnb y otras plataformas
+## Data wars en Airbnb. Estrategias para la extracción de datos de Airbnb y otras plataformas
 
 Evolución de las herramientas desarrolladas (2) para la obtención de datos de Airbnb. Dificultades, técnicas y trucos a la hora de atacar a las APIs de Airbnb y otras plataformas para obtener datos de cualquier parte del mundo.
 
@@ -55,19 +65,25 @@ Ponente: Terraferida ([terraferida.cat](https://terraferida.cat/)). Asociación 
 
 Resumen: ...
 
-Asier Pereda Benito. Presidente de Aparture ([Asociación de apartamentos turísticos de Euskadi](http://aparture.com/))
+Ponente: Asier Pereda Benito. Presidente de Aparture ([Asociación de apartamentos turísticos de Euskadi](http://aparture.com/))
 
-## Dins AirBnb.
+## Título pendiente
 
 Resumen: ...
 
-Dinsairbnb ([dinsairbnb.cat](http://dinsairbnb.cat)).
+Ponente: Dinsairbnb ([dinsairbnb.cat](http://dinsairbnb.cat)).
 
-## El impacto del turismo en el casco viejo  de bilbao mediante los modelos economía  colaborativa: 
+## El impacto del turismo en el casco viejo  de bilbao mediante los modelos economía  colaborativa 
 
-...
+Resumen: ...
 
-Álvaro Fierro ([cultumetria.com](http://cultumetria.com/)).
+Ponente: Álvaro Fierro ([cultumetria.com](http://cultumetria.com/)).
+
+## Producción de análisis gráfico colaborativo sobre Airbnb en Donostia (Montera34).
+
+En abril estuvimos organizando el taller “El efecto Airbnb en datos” produjimos colaborativamente con los participantes [un informe online sobre el efecto de las viviendas turísticas en Donostia - San Sebastián](https://lab.montera34.com/airbnb/donostia/). Combinaba un acercamiento al análisis urbano, el aprendizaje de herramientas digitales para analizar y visualizar datos espaciales de forma colaborativa.
+
+Ponente: Montera34 [montera34.com](https://montera34.com). Es el colectivo de dos desde el que Alfonso y Pablo realizan sus proyectos de desarrollo web, visualización de datos, arte digital y herramientas de participación online.
 
 # Lugar
 
