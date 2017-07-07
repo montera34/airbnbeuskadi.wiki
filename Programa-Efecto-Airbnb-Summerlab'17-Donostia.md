@@ -2,9 +2,9 @@
 
 Esta página es para organizar las ponencias y taller de Efecto Airbnb del Summerlab'17 en Donostia.
 
-+ [Cronograma](#Cronograma)
-+ [Ponencias](#Ponencias)
-+ [Taller](#Taller)
++ [Cronograma](#cronograma)
++ [Ponencias](#ponencias)
++ [Taller](#taller)
 
 Desde Montera34 estamos coordinando para los días 13 y 14 de julio el nodo de Data commons dentro del encuentro [Summerlab'17](https://www.tabakalera.eu/es/summerlab-iniciativas-ciudadanas-tecnologias-sociales) en Donostia que organiza Hirikilabs. Estará centrado en el efecto de Airbnb en Donostia pero también en aprender colaborativamente de diferentes experiencias que estudian el impacto de esta plataforma.
 
