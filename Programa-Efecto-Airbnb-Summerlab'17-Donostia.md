@@ -3,7 +3,8 @@
 Esta página es para organizar las ponencias y taller de Efecto Airbnb del Summerlab'17 en Donostia.
 
 + [Cronograma](#Cronograma)
-+ [Ponencias](#ponencias)
++ [Ponencias](#Ponencias)
++ [Taller](#Taller)
 
 Desde Montera34 estamos coordinando para los días 13 y 14 de julio el nodo de Data commons dentro del encuentro [Summerlab'17](https://www.tabakalera.eu/es/summerlab-iniciativas-ciudadanas-tecnologias-sociales) en Donostia que organiza Hirikilabs. Estará centrado en el efecto de Airbnb en Donostia pero también en aprender colaborativamente de diferentes experiencias que estudian el impacto de esta plataforma.
 
@@ -90,11 +91,42 @@ En abril estuvimos organizando el taller “El efecto Airbnb en datos” produji
 
 Ponente: **Montera34** ([montera34.com](https://montera34.com)). Es el colectivo de dos desde el que Alfonso y Pablo realizan sus proyectos de desarrollo web, visualización de datos, arte digital y herramientas de participación online.
 
+***
+
+# Taller
+
+En la parte de taller de producción colaborativa (jueves tarde y viernes mañana y tarde), más práctica, más técnica, abordaremos diferentes cuestiones por grupos que trabajarán en lo posible de manera simultánea:
+
+## Obtención de datos
+
+La API vs Scrapping. El porqué de las distintas metodologías de cada participante, mecanismos de comprobación de la integridad de los data set obtenidos...
+
+### Comparativa de captura de datos
+Se nos ha ocurrito este ejericio: ¿y si hacemos cada cual scraping de Airbnb en Euskadi para comparar métodos de captura? ([mira el hilo de Twitter](https://twitter.com/numeroteca/status/882586978457354241))
+
+Trae tu captura de datos de Airbnb en Euskadi para que podamos comparar los resultados de las diferentes metodologías de obtención (scraping, API...).
+
+Como sabemos que nos lo vais a pedir, [aquí tenéis el geoJSON de Euskadi](https://github.com/montera34/airbnbeuskadi/blob/master/data/euskadi-contorno.geojson).
+
+
+## Procesamiento de datos
+
+Generar la nueva versión del informe sobre Donosti, revisando el primero, y encontrar respuesta a preguntas que nos han planteado distintos interesados por email:
+
++ Automatización en el tratamiento de datos: R y Rmarkdown, Python jupyter...
++ Tratar los datos en función del tipo de usuario: empresa, multipropietario, propietario, pisos en economía colaborativa real
++ Disponibilidad de alojamiento por número de meses.
++ Cálculo de facturación.
++ Relación con el precio de la vivienda alquiler. ¿Qué fuentes de datos hay? histórico de precios…
++ Abierto a tus propuestas.
+
+Esta segunda parte pensamos desarrollarla en grupos de trabajo en función del interés y de los conocimientos de cada cual. Pueden tener formatos diferentes. Podéis plantear vuestras propias preguntas y trabajar en las respuestas con los interesados.
+
+
+
+***
+
+
 # Lugar
 
 Las ponencias y el taller tendrán lugar en Sala Z - [Tabakalera](https://www.tabakalera.eu/). Andre zigarrogileak plaza, 1. San Sebastián - Donostia.
-
-
-
-
-
