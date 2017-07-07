@@ -73,11 +73,15 @@ Ponente: **Asier Pereda, Presidente de Aparture** ([Asociación de apartamentos 
 
 
 
-## Título pendiente
+## Dins Airbnb. Airbnb en Baleares
 
-Resumen: ...
+Resumen: 
+Por qué nace Dinsairbnb.cat?
+Posición del Govern Balear respecto del alquiler turístico
+Breve descripción de la metodología para la obtención de datos (supongo que esto se podrá ampliar en los talleres posteriores)
 
-Ponente: Dinsairbnb ([dinsairbnb.cat](http://dinsairbnb.cat)).
+Ponente: **Miquel Àngel Mayol. Analista - Programador y creador de Dins Airbnb** ([dinsairbnb.cat](http://dinsairbnb.cat)). 
+
 
 ## El impacto del turismo en el casco viejo  de bilbao mediante los modelos economía  colaborativa 
 
