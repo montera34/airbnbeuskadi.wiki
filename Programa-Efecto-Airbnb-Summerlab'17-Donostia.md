@@ -122,6 +122,9 @@ Generar la nueva versión del informe sobre Donosti, revisando el primero, y enc
 
 Esta segunda parte pensamos desarrollarla en grupos de trabajo en función del interés y de los conocimientos de cada cual. Pueden tener formatos diferentes. Podéis plantear vuestras propias preguntas y trabajar en las respuestas con los interesados.
 
+### Procesando datos con R
+
+Puedes consultar [un generador de informes por ciudades que hemos desarrollado desde Montera34 en esta página de la wiki](Procesando-datos-con-R).
 
 
 ***
