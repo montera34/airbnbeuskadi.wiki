@@ -25,6 +25,10 @@ En esta wiki puedes encontrar toda la información práctica relacionada con el 
 
 ## Datos
 
+### Scraping
+
++ Webscraping with scrapy http://www.verginer.eu/blog/web-scraping-airbnb/ + https://github.com/verginer/bnb_scrapy_tutorial
+
 ### Fuentes
 
 + [Inside Airbnb](http://insideairbnb.com/).
