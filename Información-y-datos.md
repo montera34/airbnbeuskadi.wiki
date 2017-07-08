@@ -27,7 +27,11 @@ En esta wiki puedes encontrar toda la información práctica relacionada con el 
 
 ### Scraping
 
+**Python**
 + Webscraping with scrapy http://www.verginer.eu/blog/web-scraping-airbnb/ + https://github.com/verginer/bnb_scrapy_tutorial
+
+**Ruby**
++ Tutorial: Web Scraper: AirBnB https://medium.com/@tabor_francesca/web-scraper-airbnb-24d67939b08a
 
 ### Fuentes
 
