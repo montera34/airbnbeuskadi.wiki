@@ -128,7 +128,9 @@ Esta segunda parte pensamos desarrollarla en grupos de trabajo en función del i
 
 ### Procesando datos con R
 
-Puedes consultar [un generador de informes por ciudades que hemos desarrollado desde Montera34 en esta página de la wiki](Procesando-datos-con-R).
++ Puedes consultar [un generador de informes por ciudades que hemos desarrollado desde Montera34 en esta página de la wiki](Procesando-datos-con-R).
+
++ También puedes ver [los scripts de R](https://github.com/montera34/airbnbeuskadi/tree/master/analisis/terraferida) que usa Terraferida para analizar sus datos de Airbnb y Homeaway.
 
 
 ***
