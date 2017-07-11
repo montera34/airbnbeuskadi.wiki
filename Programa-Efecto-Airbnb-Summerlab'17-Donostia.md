@@ -34,7 +34,15 @@ _Tarde. 16.00-20.00h_<br/>**Taller**
 
 Introducción de metodología de trabajo colaborativa.
 
-Producción temática por grupos.
+Explicaremos cómo trabajar por grupos con documentos y herramientas colaborativas. Usaremos como ejemplo el [informe producido en el taller de abril'17 sobre Donostia](https://lab.montera34.com/airbnb/donostia). 
+Es aconsejable que eches un ojo a la documentación e intentes seguir alguno de los manuales de las preguntas. 
+
+Por ejemplo, estos manuales están bastante completos:
+
++ [¿Cómo se concentra la oferta por barrios de Airbnb?](https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFC%C3%B3mo-se-concentra-la-oferta-por-barrios-de-Airbnb%3F). Dificultad *ALTA*  
++ [¿Cómo está repartida la propiedad de los pisos de Airbnb?](https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFC%C3%B3mo-est%C3%A1-repartida-la-propiedad-de-los-pisos-de-Airbnb%3F). Dificultad *FÁCIL* 
+
+Luego nos dividiremos en grupos para intentar resolver las preguntas planteadas. Cada persona se apuntará a uno u otro grupo en función de sus intereses y conocimientos. En el Summerlab estamos para aprender todos de todas, así que anímate a venir con ganas de aprender y enseñar.
 
 ## Viernes 14 julio 2017
 
