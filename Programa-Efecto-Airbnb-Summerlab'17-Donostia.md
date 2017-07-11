@@ -74,7 +74,7 @@ Puedes ver los tres informes sobre MAllorca que han realizado.
 
 + [Desmuntant Airbnb I](https://terraferida.cat/2017/03/25/desmuntant-airbnb/)
 + [Desmuntant Airbnb II](https://terraferida.cat/2017/03/28/desmuntant-airbnb-part-ii/)
-+ [Desmuntant Airbnb III](https://terraferida.cat/2017/05/27/desmuntant-airbnb-homeaway-part-iii/)
++ [Desmuntant AirBnb & HomeAway III](https://terraferida.cat/2017/05/27/desmuntant-airbnb-homeaway-part-iii/)
 
 
 Ponente: **Terraferida** ([terraferida.cat](https://terraferida.cat/)). Asociación que cuestiona el consumo de territorio y se rebela contra el modelo económico basado en ocupar tierra fértil y valiosa.
