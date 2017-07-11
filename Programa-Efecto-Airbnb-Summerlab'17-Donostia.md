@@ -95,9 +95,9 @@ Breve descripción de la metodología para la obtención de datos (supongo que e
 
 Ponente: **Miquel Àngel Mayol. Analista - Programador y creador de Dins Airbnb** ([dinsairbnb.cat](http://dinsairbnb.cat)). 
 
-## AirBnB Girona
+## Análisis de AirBnB Girona
 
-Resumen: contará cómo han utilizado y adaptado la[metodología del taller de abril'17](https://github.com/montera34/airbnbeuskadi/wiki/Ejercicios) para estudiar el fenómeno en la ciudad. Esto se haría desde una perspectiva del periodismo de un medio local, en el que debemos ceñirnos a datos contrastados y no podemos confiar plenamente en los datos de scrappers o API. Y como construir un relato periodístico con todo ello. Hemos estudiado el fenómeno con los pisos turísticos licenciados y con el detalle del catastro (edificio por edificio) con las herramientas de carto. [Accede al repositorio con su trabajo](https://github.com/nachotronic/airbnbgirona/wiki/1.-Quants-pisos-tur%C3%ADstics-registrats-hi-ha-al-meu-edifici%3F).
+Resumen: contará cómo han utilizado y adaptado la [metodología del taller de abril'17](https://github.com/montera34/airbnbeuskadi/wiki/Ejercicios) para estudiar el fenómeno en la ciudad de Girona desde una perspectiva del periodismo de un medio local, en el que deben ceñirse a datos contrastados y no pueden confiar plenamente en los datos de scrappers o API para construir un relato periodístico con todo ello. Hemos estudiado el fenómeno con los pisos turísticos licenciados y con el detalle del catastro (edificio por edificio) con las herramientas de carto.com. [Accede al repositorio con su trabajo](https://github.com/nachotronic/airbnbgirona/wiki/1.-Quants-pisos-tur%C3%ADstics-registrats-hi-ha-al-meu-edifici%3F).
 
 Ponente: Ignacio García ([@nachotronic](https://twitter.com/@nachotronic)) es periodista y politólogo. Hace más de 15 años que trabaja en medios digitales como La Vanguardia, El Periódico, El Punt y TV3. Actualmente coordina los contenidos digitales de diaridegirona.cat y es responsable de su sección de Periodismo de Datos
 
