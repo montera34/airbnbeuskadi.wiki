@@ -103,7 +103,7 @@ Ponente: Ignacio García ([@nachotronic](https://twitter.com/@nachotronic)) es p
 
 ## El impacto del turismo en el casco viejo  de bilbao mediante los modelos economía  colaborativa 
 
-Resumen: ...
+Resumen: Desde Cultumetría nos encargamos de realizar estudios de impacto de la cultura y turismo en la sociedad utilizando técnicas de análisis cuantitativo. En esta sesión, se presenta [un paper publicado por la revista gipuzkoana Lurralde](http://www.ingeba.org/lurralde/lurranet/lur41/41fierro.pdf) donde se expone un caso  práctico aplicado al creciente turismo de Bilbao condicionado en parte por el llamado efecto Guggenheim y que repercute de manera especial en el Casco Viejo. 
 
 Ponente: **Álvaro Fierro** ([cultumetria.com](http://cultumetria.com/)).
 
