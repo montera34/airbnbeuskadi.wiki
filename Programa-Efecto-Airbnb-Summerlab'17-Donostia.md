@@ -70,6 +70,12 @@ Ponente: **Santi Espinosa** ([saigesp.es](http://www.saigesp.es/)), programador 
 ## Terraferida. Estructura colectiva de análisis de datos
 
 Presentación de la asociación. Explicación del trabajo colectivo de análisis de datos. Proceso de obtención, tratamiento (programas y metodología utilizados) y difusión de la información.
+Puedes ver los tres informes sobre MAllorca que han realizado.
+
++ [Desmuntant Airbnb I](https://terraferida.cat/2017/03/25/desmuntant-airbnb/)
++ [Desmuntant Airbnb II](https://terraferida.cat/2017/03/28/desmuntant-airbnb-part-ii/)
++ [Desmuntant Airbnb III](https://terraferida.cat/2017/05/27/desmuntant-airbnb-homeaway-part-iii/)
+
 
 Ponente: **Terraferida** ([terraferida.cat](https://terraferida.cat/)). Asociación que cuestiona el consumo de territorio y se rebela contra el modelo económico basado en ocupar tierra fértil y valiosa.
 
@@ -78,7 +84,6 @@ Ponente: **Terraferida** ([terraferida.cat](https://terraferida.cat/)). Asociaci
 Resumen: Aparture ha colaborado con la Hacienda de Gipuzkoa para diseñar un operativo que ha trazado con éxito a más de 600 contribuyentes de Donostia que no tributan sus ingresos provenientes del alquiler turístico. La intervención por parte de Hacienda en la práctica va a contribuir a que una parte significativa de la oferta actual de viviendas de uso turístico vuelva a su lugar natural, el mercado residencial. En Euskadi, tributando los ingresos como corresponde, sólo las viviendas de un segmento muy alto son capaces de mejorar el rendimiento del uso residencial. Según el Estudio de Impacto Fiscal presentado por Aparture en la Diputación de Gipuzkoa en marzo de este mismo año, sólo el 46% de las viviendas de uso turístico de Donostia serían rentables después de impuestos. Este mismo estudio en Bilbao, concluyó que sólo el 1% de las viviendas de uso turístico de Bilbao son rentables después de impuestos.
 
 Ponente: **Asier Pereda, Presidente de Aparture** ([Asociación de apartamentos turísticos de Euskadi](http://aparture.com/)). Co Fundador de The Rentals Collection y presidente de Aparture. The Rentals Collection es una empresa pionera en Euskadi integrando las plataformas en un modelo de empresa normalizado. The Rentals Collection es a su vez uno de los socios fundadores de Aparture, la asociación de viviendas de uso turístico de Euskadi. Aparture es una asociación con un fuerte carácter social que antepone el interés general sobre el sectorial para procurar un desarrollo sostenible del sector en colaboración con instituciones y asociaciones sectoriales del alojamiento. 
-
 
 
 ## Dins Airbnb. Airbnb en Baleares
@@ -90,6 +95,11 @@ Breve descripción de la metodología para la obtención de datos (supongo que e
 
 Ponente: **Miquel Àngel Mayol. Analista - Programador y creador de Dins Airbnb** ([dinsairbnb.cat](http://dinsairbnb.cat)). 
 
+## AirBnB Girona
+
+Resumen: contará cómo han utilizado y adaptado la[metodología del taller de abril'17](https://github.com/montera34/airbnbeuskadi/wiki/Ejercicios) para estudiar el fenómeno en la ciudad. Esto se haría desde una perspectiva del periodismo de un medio local, en el que debemos ceñirnos a datos contrastados y no podemos confiar plenamente en los datos de scrappers o API. Y como construir un relato periodístico con todo ello. Hemos estudiado el fenómeno con los pisos turísticos licenciados y con el detalle del catastro (edificio por edificio) con las herramientas de carto. [Accede al repositorio con su trabajo](https://github.com/nachotronic/airbnbgirona/wiki/1.-Quants-pisos-tur%C3%ADstics-registrats-hi-ha-al-meu-edifici%3F).
+
+Ponente: Ignacio García ([@nachotronic](https://twitter.com/@nachotronic)) es periodista y politólogo. Hace más de 15 años que trabaja en medios digitales como La Vanguardia, El Periódico, El Punt y TV3. Actualmente coordina los contenidos digitales de diaridegirona.cat y es responsable de su sección de Periodismo de Datos
 
 ## El impacto del turismo en el casco viejo  de bilbao mediante los modelos economía  colaborativa 
 
