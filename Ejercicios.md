@@ -54,4 +54,4 @@ Archivo de trabajo: https://docs.google.com/spreadsheets/d/1KtfJ5B-AEQrSEG3AtYQt
 
 + [Comparativa entre capitales vascas. Comparativa con otras ciudades (Madrid, Barcelona y Mallorca)](https://github.com/montera34/airbnbeuskadi/wiki/Comparativa-entre-capitales-vascas.-Comparativa-con-otras-ciudades-(Madrid,-Barcelona-y-Mallorca)). Dificultad *MEDIA*. Manual *No realizado*. Resultados: en parte.
 
-+ [¿Cómo se anuncian los pisos? Un análisis de las palabras usadas](https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFC%C3%B3mo-se-anuncian-los-pisos%3F-Un-an%C3%A1lisis-de-las-palabras-usadas). Dificultad *MEDIA*   
++ [¿Cómo se anuncian los pisos? Un análisis de las palabras usadas](https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFC%C3%B3mo-se-anuncian-los-pisos%3F-Un-an%C3%A1lisis-de-las-palabras-usadas). Dificultad *MEDIA*. Manual *No realizado*. Resultados: no. 
