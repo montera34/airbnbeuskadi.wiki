@@ -11,3 +11,7 @@
 Variables property_type del archivo listings de Inside Airbnb.
 
 ### 4 Qué herramientas uso para producir la visualización. Qué pasos debo seguir
+
+## Resultado
+
+Puedes consultar el resultado en el informe para Donostia https://lab.montera34.com/airbnb/donostia/#0
