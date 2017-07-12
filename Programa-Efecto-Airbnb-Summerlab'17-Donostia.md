@@ -17,6 +17,7 @@ Cronograma
 
 _Mañana. 11.00h-14.00h_<br/>
 **[Teoría. Ponencias y debate](#ponencias)**
+
 Lo más seguro es que haya streaming. Mirad las cuentas de Twitter de @montera34 e @hirikilabs. Hashtag #EfectoAirbnb.
 
 + Terraferida. Estructura colectiva de análisis de datos (Terraferida).
@@ -38,7 +39,9 @@ _Tarde. 16.00-20.00h_<br/>
 **[Taller](#taller)**
 
 Introducción de metodología de trabajo colaborativa.
+
 Trabajo por equipos.
+[Ver detalles más abajo](#taller).
 
 ## Viernes 14 julio 2017
 
@@ -150,22 +153,44 @@ Para empezar a hablar hemos empezado desarrollando un script en Rmd ([compare-da
 
 ## Procesamiento de datos
 
-Generar la nueva versión del informe sobre Donosti, revisando el primero, y encontrar respuesta a preguntas que nos han planteado distintos interesados por email:
+**Este grupo va a tratar diferentes metodologías y estrategias para analizar y publicar datos.**
 
-+ Automatización en el tratamiento de datos: R y Rmarkdown, Python jupyter...
-+ Tratar los datos en función del tipo de usuario: empresa, multipropietario, propietario, pisos en economía colaborativa real
-+ Disponibilidad de alojamiento por número de meses.
-+ Cálculo de facturación.
-+ Relación con el precio de la vivienda alquiler. ¿Qué fuentes de datos hay? histórico de precios…
-+ Abierto a tus propuestas.
+Esta parte pensamos desarrollarla en grupos de trabajo en función del interés y de los conocimientos de cada cual. Pueden tener formatos diferentes. Podéis plantear vuestras propias preguntas y trabajar en las respuestas con los interesados. Lo mejor será formar grupos de trabajo multidisciplinar (alguien que sepa usar las herramientas, otra persona que sepa de turismo, otra de mapas, diseño...).
 
-Esta segunda parte pensamos desarrollarla en grupos de trabajo en función del interés y de los conocimientos de cada cual. Pueden tener formatos diferentes. Podéis plantear vuestras propias preguntas y trabajar en las respuestas con los interesados.
+Entre otros objetivos está el generar la nueva versión del informe sobre Donosti, [revisando el primero]((https://lab.montera34.com/airbnb/donostia), y encontrar respuesta a preguntas que se han ido planteando:
 
-### [Procesando datos con R](Procesando-datos-con-R)
+### A. Automatización en el tratamiento de datos
+
+Métodos para tratar y analizar los datos de forma automatizada con herramientas como R y Rmarkdown, Python jupyter, hojas de cálculo preparadas... 
+
+#### A.1 [Procesando datos con R](Procesando-datos-con-R)
 
 + También puedes ver [los scripts de R](https://github.com/montera34/airbnbeuskadi/tree/master/analisis/terraferida) que usa Terraferida para analizar sus datos de Airbnb y Homeaway.
 
 + Puedes consultar [un generador de informes por ciudades que hemos desarrollado desde Montera34 en esta página de la wiki](Procesando-datos-con-R#montera34).
+
+### B. Clasificar los datos en función del tipo de anfitrión
+
+Los anfitriones tienen diferentes características que permiten clasificarlos según sean empresa, multipropietario, propietario, pisos en economía colaborativa real... ¿cómo clasificarlos a partir de los datos?
+
+### C. Disponibilidad de alojamiento por número de meses.
+
+Airbnb ofrece datos de cuándo está disponible un anuncio (listing) pero no queda claro 
+
+### Cálculo de facturación.
+
+¿Cómo se calcula lo que factura un anfitrión cada x tiempo? ¿y un anuncio? ¿usar el nº de reviews como atajo?
+
+### D. Relación con el precio de la vivienda alquiler
+
+Para estudiar el impacto en el alquiler residencial y en el precio de los pisos necesitamos datos en el tiempo
+
+¿Qué fuentes de datos hay? histórico de precios de alquiler, de venta…
+
+
+### Abierto a tus propuestas
+
+Hemos esbozado alguna de las cuestiones que nos gustaría tratar ¿quieres añadir las tuyas? Hazte un usuario en github.com y edita esta página.
 
 
 ***
