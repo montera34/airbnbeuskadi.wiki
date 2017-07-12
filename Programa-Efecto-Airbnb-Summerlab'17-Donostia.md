@@ -123,6 +123,12 @@ Es aconsejable que eches un ojo a la documentación e intentes seguir alguno de 
 
 Nos dividiremos en grupos para intentar resolver las preguntas planteadas. Cada persona se apuntará a uno u otro grupo en función de sus intereses y conocimientos. En el Summerlab estamos para aprender todos de todas, así que anímate a venir con ganas de aprender y enseñar.
 
+Hemos pensado que tenemos 3 grandes secciones:
+
++ [Para iniciarse](#para-iniciarse)
++ [Obtención de datos](#obtencion-de-datos)
++ [Procesamiento de datos](#procesamineto-de-datos)
+
 
 ## Para iniciarse
 
