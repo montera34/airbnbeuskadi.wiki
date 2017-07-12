@@ -167,3 +167,6 @@ Ya solo nos queda hacer el mapa de coropletas utilizando la variable `percent_tu
 Con los datos que hemos calculado en Carto podemos descargarlos y utilizar cualquier programa de hojas de cálculo para generar un gráfico de barras.
 
 En Carto: ve a modo Data view (tabla) de la capa `barrios_donostia` y en el menú Edit > Export Layer y descarga la capa como .csv.
+
+## Resultado
+Puedes consultar el resultado en el informe para Donostia https://lab.montera34.com/airbnb/donostia/#2 y en este gráfico: ![](https://lab.montera34.com/airbnb/donostia/images/bar-chart-barrios-capitales-euskadi-por-porcentaje_crop.png)
