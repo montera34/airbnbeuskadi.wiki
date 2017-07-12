@@ -1,0 +1,1 @@
+[Actividades Efecto Airbnb en Summerlab'17](https://github.com/montera34/airbnbeuskadi/wiki/Programa-Efecto-Airbnb-Summerlab'17-Donostia) | [Taller abril'17](https://github.com/montera34/airbnbeuskadi/wiki/Horario-del-taller)
