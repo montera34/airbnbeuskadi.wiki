@@ -37,4 +37,3 @@ Variables requires_licence y license del archivo listings de Inside Airbnb.
 ## Resultado
 
 Puedes consultar el resultado en el informe para Donostia https://lab.montera34.com/airbnb/donostia/#4
-Puedes consultar el resultado en el informe para Donostia https://lab.montera34.com/airbnb/donostia/#3
