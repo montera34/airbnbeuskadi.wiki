@@ -17,6 +17,7 @@ Cronograma
 
 _Mañana. 11.00h-14.00h_<br/>
 **[Teoría. Ponencias y debate](#ponencias)**
+Lo más seguro es que haya streaming. Mirad las cuentas de Twitter de @montera34 e @hirikilabs. Hashtag #EfectoAirbnb.
 
 + Terraferida. Estructura colectiva de análisis de datos (Terraferida).
 + Data wars en Airbnb. Estrategias para la extracción de datos de Airbnb y otras plataformas (Santi Espinosa).
@@ -26,32 +27,24 @@ _Mañana. 11.00h-14.00h_<br/>
 + El impacto del turismo en el casco viejo  de bilbao mediante los modelos economía  colaborativa (Álvaro Fierro).
 + Producción de análisis gráfico colaborativo sobre Airbnb en Donostia y estrategias atomatización (Montera34).
 
-Tras las ponencias habrá turno de preguntas y debate.
+Tras las ponencias habrá turno de preguntas y debate (el orden de las ponencias es orientativo).
 
 Si quieres participar como ponente, todavía estás a tiempo de presentar tu ponencia. [Escríbenos a través de este formulario](https://montera34.com/contacto/).
 
 Ponencias de 15 minutos. [Más información sobre las ponencias más abajo](#ponencias).
 
 
-_Tarde. 16.00-20.00h_<br/>**Taller**
+_Tarde. 16.00-20.00h_<br/>
+**[Taller](#taller)**
 
 Introducción de metodología de trabajo colaborativa.
-
-Explicaremos cómo trabajar por grupos con documentos y herramientas colaborativas. Usaremos como ejemplo el [informe producido en el taller de abril'17 sobre Donostia](https://lab.montera34.com/airbnb/donostia). 
-Es aconsejable que eches un ojo a la documentación e intentes seguir alguno de los manuales de las preguntas. 
-
-Por ejemplo, estos manuales están bastante completos:
-
-+ [¿Cómo se concentra la oferta por barrios de Airbnb?](https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFC%C3%B3mo-se-concentra-la-oferta-por-barrios-de-Airbnb%3F). Dificultad *ALTA*  
-+ [¿Cómo está repartida la propiedad de los pisos de Airbnb?](https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFC%C3%B3mo-est%C3%A1-repartida-la-propiedad-de-los-pisos-de-Airbnb%3F). Dificultad *FÁCIL* 
-
-Luego nos dividiremos en grupos para intentar resolver las preguntas planteadas. Cada persona se apuntará a uno u otro grupo en función de sus intereses y conocimientos. En el Summerlab estamos para aprender todos de todas, así que anímate a venir con ganas de aprender y enseñar.
+Trabajo por equipos.
 
 ## Viernes 14 julio 2017
 
 _Mañana. 10.00h-14.00h_<br/>
 _Tarde. 16.00h-18.00h_<br/>
-**Taller**
+**[Taller](#taller)**
 
 Producción temática por grupos.
 
@@ -59,8 +52,6 @@ _Tarde 18.00-20.00h_<br/>
 **Presentación conclusiones** 
 
 ***
-
-
 
 Ponencias
 ==========
@@ -122,19 +113,40 @@ Ponente: **Montera34** ([montera34.com](https://montera34.com)). Es el colectivo
 Taller
 ==========
 
-En la parte de taller de producción colaborativa (jueves tarde y viernes mañana y tarde), más práctica, más técnica, abordaremos diferentes cuestiones por grupos que trabajarán en lo posible de manera simultánea:
+En la parte de taller de producción colaborativa (jueves tarde y viernes mañana y tarde), más práctica y más técnica, abordaremos diferentes cuestiones a resolver por grupos que trabajarán en lo posible de manera simultánea.
+
+Explicaremos cómo trabajar por grupos con documentos y herramientas colaborativas. Usaremos como ejemplo el [informe producido en el taller de abril'17 sobre Donostia](https://lab.montera34.com/airbnb/donostia). 
+Es aconsejable que eches un ojo a la documentación e intentes seguir alguno de los manuales de las preguntas. 
+
+Nos dividiremos en grupos para intentar resolver las preguntas planteadas. Cada persona se apuntará a uno u otro grupo en función de sus intereses y conocimientos. En el Summerlab estamos para aprender todos de todas, así que anímate a venir con ganas de aprender y enseñar.
+
+
+## Para iniciarse
+
+Por ejemplo, puedes revisar estos manuales están bastante completos, que sirvieron de ejercicio de iniciación en el taller anterior:
+
++ [¿Cómo se concentra la oferta por barrios de Airbnb?](https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFC%C3%B3mo-se-concentra-la-oferta-por-barrios-de-Airbnb%3F). Dificultad *ALTA*  
++ [¿Cómo está repartida la propiedad de los pisos de Airbnb?](https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFC%C3%B3mo-est%C3%A1-repartida-la-propiedad-de-los-pisos-de-Airbnb%3F). Dificultad *FÁCIL* 
 
 ## Obtención de datos
 
-La API vs Scrapping. El porqué de las distintas metodologías de cada participante, mecanismos de comprobación de la integridad de los data set obtenidos...
+**Este grupo de trabajo abordará las dificultades, estrategias y herramientas para conseguir datos de las diferentes plataformas de alquiler de vivienda turística y hacerlas disponibles a otras personas**.
+
+¿Por qué usar API o web scrapping? El porqué de las distintas metodologías de cada participante, mecanismos de comprobación de la integridad de los data set obtenidos...
+
+¿Cómo compartir los datos que vamos capturando? ¿crear un repositorio común? ¿repositorios distribuidos?
+
+Pensamos que Santi Espinosa y Dins Airbnb tienen mucho que decir en este campo por su experiencia previa con el tema.
 
 ### Comparativa de captura de datos
+
 Se nos ha ocurrito este ejericio: ¿y si hacemos cada cual scraping de Airbnb en Euskadi para comparar métodos de captura? ([mira el hilo de Twitter](https://twitter.com/numeroteca/status/882586978457354241))
 
 Trae tu captura de datos de Airbnb en Euskadi para que podamos comparar los resultados de las diferentes metodologías de obtención (scraping, API...).
 
 Como sabemos que nos lo vais a pedir, [aquí tenéis el geoJSON de Euskadi](https://github.com/montera34/airbnbeuskadi/blob/master/data/euskadi-contorno.geojson).
 
+Para empezar a hablar hemos empezado desarrollando un script en Rmd ([compare-datasets.Rmd](https://github.com/montera34/airbnbeuskadi/blob/master/analisis/montera34/compare-datasets.Rmd)) que compara dos bases de datos de Airbnb. Puedes ver los resultados para [Gipuzkoa](https://lab.montera34.com/airbnb/process/montera34/compare-datasets_insideairbnb-vs-api-mapa_gipuzkoa.html) y [Donostia](https://lab.montera34.com/airbnb/process/montera34/compare-datasets_insideairbnb-vs-api-mapa_gipuzkoa.html).
 
 ## Procesamiento de datos
 
