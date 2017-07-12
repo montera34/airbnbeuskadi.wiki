@@ -41,4 +41,6 @@ Utiliza este script para seleccionar solo los usuarios con estas `host_id` (de l
 
 Colorea con un mapa de categorías, siendo la categoría `host_id`.
 
+## Resultado
 
+Puedes consultar el resultado en el informe para Donostia https://lab.montera34.com/airbnb/donostia/#3 
