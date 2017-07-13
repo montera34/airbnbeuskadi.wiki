@@ -208,6 +208,10 @@ Para estudiar el impacto en el alquiler residencial y en el precio de los pisos 
 
 ¿Qué fuentes de datos hay? histórico de precios de alquiler, de venta…
 
+### Grupo 8+10 : Precio por barrio en Donostia: 
+http://piratepad.net/TbYpkFyM5I 
+
+
 
 ### Abierto a tus propuestas
 
