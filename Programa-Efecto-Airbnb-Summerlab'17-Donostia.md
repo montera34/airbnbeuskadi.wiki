@@ -211,6 +211,12 @@ Para estudiar el impacto en el alquiler residencial y en el precio de los pisos 
 ### Grupo 1: ¿de dónde provienen los visitantes a Donostia de Airbnb?
 https://docs.google.com/document/d/1zMLcwOTmJb3IVHAl7lEOv26FoR1Zd517LzgYmgwxPRM/edit
 
+### Grupo 3: ¿Qué viviendas son rentables?
+Una serie de diagramas de Sankey para explicar rentabilidad con y sin impuestos.
+
+### Grupo 5: Cómo automatizar la recogida y almacenamiento de datos de alojamientos turísticos
+https://github.com/Saigesp/summerbnb/wiki
+
 
 ### Grupo 8+10 : Precio por barrio en Donostia: 
 http://piratepad.net/TbYpkFyM5I 
