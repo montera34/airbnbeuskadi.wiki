@@ -23,7 +23,7 @@ Lo más seguro es que haya streaming. Mirad las cuentas de Twitter de @montera34
 + Terraferida. Estructura colectiva de análisis de datos (Terraferida).
 + Data wars en Airbnb. Estrategias para la extracción de datos de Airbnb y otras plataformas (Santi Espinosa).
 + Airbnb en Baleares (Dins Airbnb)
-+ Análisis de AirBnB Girona (Ignacio García)
++ Análisis de AirBnB Girona (Nacho García)
 + ¿Qué variables explican el grado de impacto de las viviendas de uso turístico sobre el mercado de alquiler residencial? (Aparture. Asociación de apartamentos turísticos de Euskadi)
 + El impacto del turismo en el casco viejo  de bilbao mediante los modelos economía  colaborativa (Álvaro Fierro).
 + Producción de análisis gráfico colaborativo sobre Airbnb en Donostia y estrategias atomatización (Montera34).
@@ -97,7 +97,9 @@ Ponente: **Miquel Àngel Mayol. Analista - Programador y creador de Dins Airbnb*
 
 Resumen: contará cómo han utilizado y adaptado la [metodología del taller de abril'17](https://github.com/montera34/airbnbeuskadi/wiki/Ejercicios) para estudiar el fenómeno en la ciudad de Girona desde una perspectiva del periodismo de un medio local, en el que deben ceñirse a datos contrastados y no pueden confiar plenamente en los datos de scrappers o API para construir un relato periodístico con todo ello. Hemos estudiado el fenómeno con los pisos turísticos licenciados y con el detalle del catastro (edificio por edificio) con las herramientas de carto.com. [Accede al repositorio con su trabajo](https://github.com/nachotronic/airbnbgirona/wiki/1.-Quants-pisos-tur%C3%ADstics-registrats-hi-ha-al-meu-edifici%3F).
 
-Ponente: Ignacio García ([@nachotronic](https://twitter.com/@nachotronic)) es periodista y politólogo. Hace más de 15 años que trabaja en medios digitales como La Vanguardia, El Periódico, El Punt y TV3. Actualmente coordina los contenidos digitales de diaridegirona.cat y es responsable de su sección de Periodismo de Datos
+La web del trabajo: (http://mas.diaridegirona.cat/pisos-turistics-girona/)
+
+Ponente: Nacho García ([@nachotronic](https://twitter.com/@nachotronic)) es periodista y politólogo. Hace más de 15 años que trabaja en medios digitales como La Vanguardia, El Periódico, El Punt y TV3. Actualmente coordina los contenidos digitales de diaridegirona.cat y es responsable de su sección de Periodismo de Datos
 
 ## El impacto del turismo en el casco viejo  de bilbao mediante los modelos economía  colaborativa 
 
