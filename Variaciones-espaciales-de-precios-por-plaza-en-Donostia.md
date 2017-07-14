@@ -40,13 +40,12 @@ Privilegiamos el uso de software libre, de acuerdo con nuestras ganas de facilit
 
 #### 3) Producción de las mapas
 
-        **3-A) trabajo sobre la hoja de cálculo (Libreoffice Calc)**
+        **3-A) trabajo sobre QGIS**
 
-        **3-B) trabajo sobre QGIS**
+        **3-B) trabajo sobre los datos iniciales**
 
         **3-C) trabajo sobre carto.com**
-    
-        **3-C) trabajo sobre carto.com**
+ 
 1. Conectate a [CARTO](carto.com)carto.com y crea una cuenta de usuario (capturas de pantalla 1,2)
 
 2. Cliquea sobre  "New map" para crear un nuevo mapa. (captura de pantalla 3)
@@ -62,6 +61,13 @@ HERRAMIENTAS:
 * https://stephaneginier.com/sculptgl/
 
 PROCESO:
-1- Elegir la capa de datos de los barrios y poner esa capa en color blanco o muy claro para diferenciar bien el fondo de la visualización que nos interesa
-2- 
+1- Trabajo sobre carto.com: El objetivo es limpiar la carta para que sea más fácil crear un archivo 3D donde se visualizan las variaciones de precio por una altura espacial diferente. 
+Elegir la capa de datos de los barrios y poner esa capa en color blanco o muy claro para diferenciar bien el fondo de la visualización que nos interesa
+2- Hacer una captura de pantalla del mapa en formato :jpeg. 
+Convertir el .jpeg en archivo .stl con embossify.com, utilizando la opción "thicker" - "darker". Embossify permite asociar cada color de cada zona a una altura propia (proporcional a los precios), Importante: elegir "width"=
+3- Abrir tinkercad.com para trabajar sobre el archivo .stl. 
+Estirar la altura general del mapa con el punto-flecha en el centro del mapa. 
+Así se ven mejor las diferencias entre
+4- 
+
 Hacer una captura de pantalla
