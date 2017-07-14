@@ -29,5 +29,5 @@ Si se desea ver numéricamente la frecuencia de las palabras, se puede usar el s
 
 `cat("Word\tFREQ\tPERCENT", temple.sorted.table, file="OUTPUT.txt", sep="\n")`
 
-Aquí se verá el conteo total de palabras, la frecuencia absoluta de cada una y el porcentaje 
+Aquí se verá la frecuencia absoluta de cada palabra y el porcentaje 
 
