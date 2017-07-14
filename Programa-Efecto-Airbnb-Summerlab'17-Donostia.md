@@ -208,6 +208,9 @@ Para estudiar el impacto en el alquiler residencial y en el precio de los pisos 
 
 ¿Qué fuentes de datos hay? histórico de precios de alquiler, de venta…
 
+***
+Pad para compartir documentos en el taller https://public.etherpad-mozilla.org/p/efecto.airbnb
+
 ### Grupo 1: ¿de dónde provienen los visitantes a Donostia de Airbnb?
 https://docs.google.com/document/d/1zMLcwOTmJb3IVHAl7lEOv26FoR1Zd517LzgYmgwxPRM/edit
 
