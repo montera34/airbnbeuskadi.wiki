@@ -2,7 +2,7 @@
 
 **METODOLOGÍA**
 
-* Seleccionar la columna **NAME **del listing pertinente
+* Seleccionar la columna **NAME** del listing pertinente
 * Crear un fichero de texto con el texto copiado
 * Ir a [https://timdream.org/wordcloud](https://timdream.org/wordcloud)
 * Seleccionar FILE y subir el fichero de texto
