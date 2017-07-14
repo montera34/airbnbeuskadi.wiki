@@ -233,6 +233,8 @@ Participantes: Ana Boto, Claudia Yubero, Habib Belaribi, Pablo Rey, Pablo de Mig
 
 Documentación [visualizaciones espaciales](https://github.com/montera34/airbnbeuskadi/wiki/Variaciones-espaciales-de-precios-por-plaza-en-Donostia) de precios de alquiler de plazas airbnb en Donostia.
 
+Documentos de proceso: https://docs.google.com/document/d/1hKD4akuJ2689Qu4bUkpf1Les5NdxhkeIKsuMjQaghNs/edit?usp=sharing
+
 ***
 
 
