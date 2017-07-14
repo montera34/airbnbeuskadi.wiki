@@ -221,7 +221,7 @@ https://github.com/Saigesp/summerbnb/wiki
 ### Grupo 8+10 (Ana Boto, Claudia Yubero, Habib Belaribi, Pablo de Miguel, Patxi Sesigain): Queremos sacar visualizaciones significativas de las variaciones de precios de alquiler de plazas airbnb por barrio en Donostia
 http://piratepad.net/TbYpkFyM5I 
 
-####1) Preguntas, gráfico(s) objetivo(s), datos necesarios
+#### 1) Preguntas, gráfico(s) objetivo(s), datos necesarios
          _a) ¿Cuales son el precio medio y mediano de alquiler por barrio en Donostia para una fecha dada?_
      Gráfico de barras 
      
@@ -251,27 +251,23 @@ http://piratepad.net/TbYpkFyM5I
    - exploramos QGIS con Claudia: QGIS permite asociar las coordenadas de puntos geográficos(longitud, latitud), en nuestro caso las viviendas sobre airbnb,  con las coordenadas de la fronteras de los barrios de Donostia, superponiendo 2 bases de datos (base 1: fronteras de los barrios, base 2: coordenadas de las viviendas)
      
    
-       **2-B) Herramienta: **
-  Para los cálculos (medias y medianas, asociar un barrio a cada vivienda): Hoja de cálculo de LibreOffice (Calc) 
-  
-  Para hacer un análisis sobre un mapa geográfico:
-         - http://qgis.org/en/site/ : herramienta GIS (sistema de información geográfica) de la comunidad de software libre y open-source (FOSS) 
-         - alternativa: https://carto.com/ : software en línea, se usa dentro de tu navegador
+       **2-B) Herramientas: **
+Privilegiamos el uso de software libre, de acuerdo con nuestras ganas de facilitar el compartimiento de conocimiento con cualquier persona con esté interesada en este tema:
 
-  
-  
-
+* Para los cálculos (medias y medianas, asociar un barrio a cada vivienda): Hoja de cálculo de LibreOffice (Calc) 
+* Para hacer un análisis sobre un mapa geográfico:
+- http://qgis.org/en/site/ : herramienta GIS (sistema de información geográfica) de la comunidad de software libre y open-source (FOSS) 
+- alternativa: https://carto.com/ : software en línea, se usa dentro de tu navegador
 
 
 #### 3) Producción de las mapas
 
         **3-A) trabajo sobre la hoja de cálculo (Libreoffice Calc)**
 
-     
+        **3-B) trabajo sobre QGIS**
 
-     3-B) trabajo sobre QGIS
-     3-C) trabajo sobre carto.com
-     
+        **3-C) trabajo sobre carto.com**
+    
 
 
 
