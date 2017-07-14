@@ -223,7 +223,7 @@ https://github.com/Saigesp/summerbnb/wiki
 
 ### Análisis de los precios por plaza en pisos completos en Donostia
 
-Participantes: Ana Boto, Claudia Yubero, Habib Belaribi, Pablo de Miguel, Patxi Sesigain
+Participantes: Ana Boto, Claudia Yubero, Habib Belaribi, Pablo Rey, Pablo de Miguel, Patxi Sesigai 
 
 Documentación [visualizaciones espaciales](https://github.com/montera34/airbnbeuskadi/wiki/Variaciones-espaciales-de-precios-por-plaza-en-Donostia) de precios de alquiler de plazas airbnb en Donostia.
 
