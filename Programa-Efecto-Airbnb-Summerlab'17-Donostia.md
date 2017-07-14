@@ -218,8 +218,60 @@ Una serie de diagramas de Sankey para explicar rentabilidad con y sin impuestos.
 https://github.com/Saigesp/summerbnb/wiki
 
 
-### Grupo 8+10 : Precio por barrio en Donostia: 
+### Grupo 8+10 (Ana Boto, Claudia Yubero, Habib Belaribi, Pablo de Miguel, Patxi Sesigain): Queremos sacar visualizaciones significativas de las variaciones de precios de alquiler de plazas airbnb por barrio en Donostia
 http://piratepad.net/TbYpkFyM5I 
+
+####1) Preguntas, gráfico(s) objetivo(s), datos necesarios
+         _a) ¿Cuales son el precio medio y mediano de alquiler por barrio en Donostia para una fecha dada?_
+     Gráfico de barras 
+     
+
+        _b) ¿Cuales son las variaciones de precio de alquiler en Donostia para una fecha dada?_
+     Mapa geográfico con 1 punto de color por vivienda.
+     El color de cada zona (cuadros de unos cientos metros) varia proporcionalmente al precio medio del alquiler por plaza en esta zona. Los colores son un degradado determinado que se aplica a los quantiles estadísticos de los precios (nosotros definimos cuantos quantiles).
+     
+     Datos de airbnb que necesitamos para trabajar (Columnas dentro del archivo csv):
+       - Id_piso
+       - Longitud
+       - Latitud
+          - Añadir una columna: barrio (con longitud y latitud de un id_piso dado)
+       - Precio_alquiler
+       - fecha del conjunto de datos (para comparar la evolución de los precios otro día en el futuro por ejemplo)
+    
+     Solución: tenemos el archivo de datos de viviendas airbnb sobre qué vamos a trabajar 
+               y el archivo con las coordenadas de las fronteras de los barrios de Donostia (GIS: formato .shp) 
+      
+
+#### 2) Proceso, herramientas para producir el gráfico
+       **2-A) Proceso:**
+   - Nos basamos inicialmente en el ejemplo descrito en: https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFC%C3%B3mo-se-concentra-la-oferta-por-barrios-de-Airbnb%3F
+   - Miramos un ejemplo de extracto csv para entender qué tipos de datos tenemos
+   - hablamos de gŕaficos que nos podrían interesar, y conversarmos para identificar 1 pregunta, y rápidamente 2 preguntas, y 1 sub-pregunta por pregunta (total= 3 preguntas, 3 mapas) 
+   - Pablo nos sugera mirar carto.com
+   - exploramos QGIS con Claudia: QGIS permite asociar las coordenadas de puntos geográficos(longitud, latitud), en nuestro caso las viviendas sobre airbnb,  con las coordenadas de la fronteras de los barrios de Donostia, superponiendo 2 bases de datos (base 1: fronteras de los barrios, base 2: coordenadas de las viviendas)
+     
+   
+       **2-B) Herramienta: **
+  Para los cálculos (medias y medianas, asociar un barrio a cada vivienda): Hoja de cálculo de LibreOffice (Calc) 
+  
+  Para hacer un análisis sobre un mapa geográfico:
+         - http://qgis.org/en/site/ : herramienta GIS (sistema de información geográfica) de la comunidad de software libre y open-source (FOSS) 
+         - alternativa: https://carto.com/ : software en línea, se usa dentro de tu navegador
+
+  
+  
+
+
+
+#### 3) Producción de las mapas
+
+        **3-A) trabajo sobre la hoja de cálculo (Libreoffice Calc)**
+
+     
+
+     3-B) trabajo sobre QGIS
+     3-C) trabajo sobre carto.com
+     
 
 
 
