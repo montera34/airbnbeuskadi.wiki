@@ -221,7 +221,7 @@ Una serie de diagramas de Sankey para explicar rentabilidad con y sin impuestos.
 https://github.com/Saigesp/summerbnb/wiki
 
 
-### Grupo 8+10 (Ana Boto, Claudia Yubero, Habib Belaribi, Pablo de Miguel, Patxi Sesigain): Queremos sacar visualizaciones espaciales de las variaciones de precios de alquiler de plazas airbnb en Donostia.
+### Grupo 8+10 (Ana Boto, Claudia Yubero, Habib Belaribi, Pablo de Miguel, Patxi Sesigain): Queremos sacar [visualizaciones espaciales](https://github.com/montera34/airbnbeuskadi/wiki/Grupo-8-10:-Variaciones-espaciales-de-precios-por-plaza-en-Donostia---12-de-Julio-2017) de precios de alquiler de plazas airbnb en Donostia.
 
 
 
