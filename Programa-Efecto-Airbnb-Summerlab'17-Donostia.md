@@ -212,27 +212,26 @@ Para estudiar el impacto en el alquiler residencial y en el precio de los pisos 
 Pad para compartir documentos en el taller https://public.etherpad-mozilla.org/p/efecto.airbnb
 
 ### ¿De qué países provienen los visitantes a Donostia de Airbnb?
+
 Documentación: https://github.com/montera34/airbnbeuskadi/wiki/%C2%BFDe-d%C3%B3nde-vienen-los-usuarios-de-Airbnb%3F
+
 Archivos: https://drive.google.com/drive/folders/0B9BxcXl93Yzya0gxU1FoUnpmX0U
 
 ### Grupo 3: ¿Qué viviendas son rentables?
+
 Una serie de diagramas de Sankey para explicar rentabilidad con y sin impuestos.
 
+
 ### Grupo 5: Cómo automatizar la recogida y almacenamiento de datos de alojamientos turísticos
-https://github.com/Saigesp/summerbnb/wiki
+
+Puedes acceder a la documentación del proyecto en https://github.com/Saigesp/datahippo/wiki
+Sigue la cuenta de Twitter para estar al tanto: [@data_hippo](https://twitter.com/data_hippo)
 
 ### Análisis de los precios por plaza en pisos completos en Donostia
 
 Participantes: Ana Boto, Claudia Yubero, Habib Belaribi, Pablo Rey, Pablo de Miguel, Patxi Sesigai 
 
 Documentación [visualizaciones espaciales](https://github.com/montera34/airbnbeuskadi/wiki/Variaciones-espaciales-de-precios-por-plaza-en-Donostia) de precios de alquiler de plazas airbnb en Donostia.
-
-
-
-### Abierto a tus propuestas
-
-Hemos esbozado alguna de las cuestiones que nos gustaría tratar ¿quieres añadir las tuyas? Hazte un usuario en github.com y edita esta página.
-
 
 ***
 
