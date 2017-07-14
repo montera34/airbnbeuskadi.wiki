@@ -273,6 +273,7 @@ Privilegiamos el uso de software libre, de acuerdo con nuestras ganas de facilit
     
         **3-C) trabajo sobre carto.com**
 1. Conectate a [CARTO](carto.com)carto.com y crea una cuenta de usuario (capturas de pantalla 1,2)
+
 2. Cliquea sobre  "New map" para crear un nuevo mapa. (captura de pantalla 3)
 3. Busca los 2 archivos que necesitas: fronteras de los barrios (https://github.com/montera34/airbnbeuskadi/blob/master/data/barrios-donostia.zip --- cliquea sobre "raw zip" para bajar el archivo), datos de las viviendas (https://raw.githubusercontent.com/montera34/airbnbeuskadi/master/data/listings_con_barrios_donostia_merged.csv  --- haz clic en el botón derecho para "bajarte los datos" --- guárdalos en un tu hoja de calculo en formato .csv). (capturas de pantalla 7,8)
 4. Cliquea sobre el menu "connect dataset" para subir los 2 archivos: (capturas de pantalla 4,5,6)
@@ -281,12 +282,12 @@ Privilegiamos el uso de software libre, de acuerdo con nuestras ganas de facilit
       **3-D) trabajo para dibujar y imprimir las variaciones de precio por zona en la forma de un mapa 3D**
 
 HERRAMIENTAS:
-embossify.com
-tinkercad.com
-https://stephaneginier.com/sculptgl/
+* embossify.com
+* tinkercad.com
+* https://stephaneginier.com/sculptgl/
 
 PROCESO:
-1- Elegir la capa de datos de los barrios y poner esa capa en color verde para diferenciar bien el fondo de la visualización
+1- Elegir la capa de datos de los barrios y poner esa capa en color blanco o muy claro para diferenciar bien el fondo de la visualización que nos interesa
 2- 
 Hacer una captura de pantalla
 
