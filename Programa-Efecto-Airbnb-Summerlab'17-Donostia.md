@@ -271,6 +271,13 @@ Privilegiamos el uso de software libre, de acuerdo con nuestras ganas de facilit
 
         **3-C) trabajo sobre carto.com**
     
+        **3-C) trabajo sobre carto.com**
+Conectate a [CARTO](carto.com)carto.com y crea una cuenta de usuario (capturas de pantalla 1,2)
+Cliquea sobre  "New map" para crear un nuevo mapa. (captura de pantalla 3)
+Busca los 2 archivos que necesitas: fronteras de los barrios (https://github.com/montera34/airbnbeuskadi/blob/master/data/barrios-donostia.zip --- cliquea sobre "raw zip" para bajar el archivo), datos de las viviendas (https://raw.githubusercontent.com/montera34/airbnbeuskadi/master/data/listings_con_barrios_donostia_merged.csv  --- haz clic en el botón derecho para "bajarte los datos" --- guárdalos en un tu hoja de calculo en formato .csv). (capturas de pantalla 7,8)
+Cliquea sobre el menu "connect dataset" para subir los 2 archivos: (capturas de pantalla 4,5,6)
+Cliquea sobre el símbolo para modificar tu nuevo mapa "untitled map" : darle un título, una descripción y luego trabajar sobre los datos...(captura de pantalla 9)
+
 
 
 
