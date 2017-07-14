@@ -23,9 +23,7 @@ Si se desea ver numéricamente la frecuencia de las palabras, se puede usar el s
 
 `freq1<-sort(freq, decreasing=TRUE)`
 
-`percent<- round(100*(freq1/sum(freq1)),3)`
-
-`#percent<- (freq1/sum(freq1))`
+`percent<- round(100*(freq1/length(avisos)),3)`
 
 `temple.sorted.table<-paste(names(freq1), freq1, percent, sep="\t")`
 
