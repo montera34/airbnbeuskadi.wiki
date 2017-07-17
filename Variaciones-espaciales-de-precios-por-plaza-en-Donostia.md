@@ -41,12 +41,34 @@ Privilegiamos el uso de software libre, de acuerdo con nuestras ganas de facilit
 #### 3) Producción de las mapas
 
         **3-A) trabajo sobre QGIS**
+Paso 1: cargar capa csv con los datos de airbnb en QGIS. Al cargarla nos pedirá la proyección. Nos aseguramos de que es la misma en todas las capas. En este caso elegimos WGS 84: EPSG 4326.
 
-        **3-B) trabajo sobre los datos iniciales**
+Aparecen en QGIS todos los anuncios repartidos por DSS. Algunos de ellos están en el mar. 
+
+
+Paso 2: para no perder los puntos que están en el mar los movemos al barrio mas cercano. Consideramos el movimiento siempre con menos de 100m para que el error no sobrepase el propio error de Airbnb.
+Vectorial > herramienta de investigación > selección por localización > en el cuadro de dialogo se anade la capa de puntos con la capa a intersectar (barrios) y se pincha la opción inconexo.
+Una vez que están todos los anuncios en tierra se genera una columna con las coordenadas x e y nuevas.
+ 
+Se crea una capa a parte para obtener los puntos que estan en el mar (son 31). Solo para verlos e identificar cuales debemos mover.
+ 
+Identificamos cada uno de ellos en la capa con la que vamos a trabajar y los movemos “a mano” a la zona m’as próxima edificada. Herramienta Mover objetos espaciales.
+
+
+Paso 3: utilizamos la herramienta Unir atributos por localizacion para anadir informacion (de barrio) a la base de datos de los anuncios.
+ 
+
+
+        **3-B) trabajo sobre los datos en hoja de cálculo**
+
+Se transforma la nueva base de datos en hoja de calculo para limpiarla:
+Quitar informacion irrelevante (codigo de barrio, las shape lenght y area tec.) para dejar BAR_DS_O
+Nota. Resumen de metodología (ver wiki para más detalles https://github.com/montera34/airbnbeuskadi/wiki/Variaciones-espaciales-de-precios-por-plaza-en-Donostia).
+Partimos de una base de datos que recoge los anuncios del día 28 de marzo de 2017 (martes) y completada con los anuncios de una segunda base de datos (1830). Hemos calculado la media de los precios por plaza de cada anuncio. El dato precios por plaza nos permite comparar pisos de diferente tamaño. Nos hemos centrado solo en los pisos turísticos completos (1346), eliminando las habitaciones compartidas y las habitaciones privadas (suponiendo que estas no están en pisos turísticos completos, aunque sabemos que puede no ser así siempre). A cada anuncio le hemos asignado el barrio en el que se ubica y como en 3 casos no reconocía el barrio hemos eliminado estos registros (1343). También hemos eliminado otros 2 que no tenían dato de precio precio (1341). Las medias por barrio se han obtenido sobre este total de registros. Para analizar la distribución espacial hemos optado por hacer cuadriculas dado el gran número de puntos según propone carto.com.
 
         **3-C) trabajo sobre carto.com**
  
-1. Conectate a [CARTO](carto.com)carto.com y crea una cuenta de usuario (capturas de pantalla 1,2)
+1. Conectate a [CARTO](carto.com9 y crea una cuenta de usuario (capturas de pantalla 1,2)
 2. Cliquea sobre  "New map" para crear un nuevo mapa. (captura de pantalla 3)
 3. Busca los 2 archivos que necesitas: fronteras de los barrios (https://github.com/montera34/airbnbeuskadi/blob/master/data/barrios-donostia.zip --- cliquea sobre "raw zip" para bajar el archivo), datos de las viviendas (https://raw.githubusercontent.com/montera34/airbnbeuskadi/master/data/listings_con_barrios_donostia_merged.csv  --- haz clic en el botón derecho para "bajarte los datos" --- guárdalos en un tu hoja de calculo en formato .csv). (capturas de pantalla 7,8)
 4. Cliquea sobre el menu "connect dataset" para subir los 2 archivos: (capturas de pantalla 4,5,6)
