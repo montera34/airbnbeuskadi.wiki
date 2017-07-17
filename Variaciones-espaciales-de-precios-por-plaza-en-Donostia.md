@@ -61,13 +61,18 @@ HERRAMIENTAS:
 * https://stephaneginier.com/sculptgl/
 
 PROCESO:
-1- Trabajo sobre carto.com: El objetivo es limpiar la carta para que sea más fácil crear un archivo 3D donde se visualizan las variaciones de precio por una altura espacial diferente. 
-Elegir la capa de datos de los barrios y poner esa capa en color blanco o muy claro para diferenciar bien el fondo de la visualización que nos interesa
-2- Hacer una captura de pantalla del mapa en formato :jpeg. 
-Convertir el .jpeg en archivo .stl con embossify.com, utilizando la opción "thicker" - "darker". Embossify permite asociar cada color de cada zona a una altura propia (proporcional a los precios), Importante: elegir "width"=
-3- Abrir tinkercad.com para trabajar sobre el archivo .stl. 
-Estirar la altura general del mapa con el punto-flecha en el centro del mapa. 
-Así se ven mejor las diferencias entre
-4- 
+* 1- Trabajo sobre carto.com: El objetivo es limpiar la carta para que sea más fácil crear un archivo 3D donde se visualizan las variaciones de precio por una altura espacial diferente. 
+* 2- Elegir la capa de datos de los barrios y poner esa capa en color blanco o muy claro para diferenciar bien el fondo de la visualización que nos interesa
+* 3- Hacer una captura de pantalla del mapa en formato :jpeg. 
+* 4- Convertir el .jpeg en archivo .stl con embossify.com, utilizando la opción "thicker" - "darker". Embossify permite asociar cada color de cada zona a una altura propia (proporcional a los precios), Importante: elegir "width"= 5 (o otro cifra pequeña) para que las diferencias de altura entre cada quintile de precio medio se vean bien.
+* 5- Abrir tinkercad.com para trabajar sobre el archivo .stl. 
+* 6- Estirar la altura general del mapa con el punto-flecha en el centro del mapa. 
+* 7- Así se ven mejor las diferencias de alturas entre cada quintile.
 
-Hacer una captura de pantalla
+Ejemplo de resultado para imprimir:
+`<a href="http://fr.tinypic.com?ref=j90i2u" target="_blank"><img src="http://i67.tinypic.com/j90i2u.png" border="0" alt="Image and video hosting by TinyPic"></a>`
+
+
+Otras ideas de visualización para la próxima vez: 
+a- con una impresora 3D que tiene RGB, se podría hacer un color por torre/barra según el precio medio que representa, para diferenciar las "torres invisibles" cada quintile.
+b- con una impresora 3D que tiene RGB,hacer un color por quintile dentro de cada torre, y así ver un degradado de color para cada torre y entonces para el mapa 3D en general.
