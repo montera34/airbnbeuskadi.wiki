@@ -61,7 +61,7 @@ HERRAMIENTAS:
 
 PROCESO:
 * 1- Trabajo sobre carto.com: El objetivo es limpiar la carta para que sea más fácil crear un archivo 3D donde se visualizan las variaciones de precio por una altura espacial diferente. 
-![Resultado obtenido:](http://i65.tinypic.com/2e1acls.png)
+![Resultado obtenido:](http://i66.tinypic.com/15x7729.png)
 
 * 2- Elegir la capa de datos de los barrios y poner esa capa en color blanco o muy claro para diferenciar bien el fondo de la visualización que nos interesa
 * 3- Hacer una captura de pantalla del mapa en formato :jpeg. 
