@@ -69,7 +69,7 @@ PROCESO:
 * 6- Estirar la altura general del mapa con el punto-flecha en el centro del mapa. 
 * 7- Así se ven mejor las diferencias de alturas entre cada quintile.
 
-![Ejemplo de resultado para imprimir:](http://i67.tinypic.com/j90i2u.png)
+![Ejemplo de resultado para imprimir:](http://i65.tinypic.com/2e1acls.png)
 
 
 
