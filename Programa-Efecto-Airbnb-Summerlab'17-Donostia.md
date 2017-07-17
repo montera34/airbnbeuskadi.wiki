@@ -227,13 +227,15 @@ Una serie de diagramas de Sankey para explicar rentabilidad con y sin impuestos.
 Puedes acceder a la documentación del proyecto en https://github.com/Saigesp/datahippo/wiki
 Sigue la cuenta de Twitter para estar al tanto: [@data_hippo](https://twitter.com/data_hippo)
 
-### Análisis de los precios por plaza en pisos completos en Donostia
+### Grupo 8+10: Análisis de los precios por plaza en pisos completos en Donostia
 
 Participantes: Ana Boto, Claudia Yubero, Habib Belaribi, Pablo Rey, Pablo de Miguel, Patxi Sesigai 
 
-Documentación [visualizaciones espaciales](https://github.com/montera34/airbnbeuskadi/wiki/Variaciones-espaciales-de-precios-por-plaza-en-Donostia) de precios de alquiler de plazas airbnb en Donostia.
+Resumen proceso y metodología: https://docs.google.com/document/d/1hKD4akuJ2689Qu4bUkpf1Les5NdxhkeIKsuMjQaghNs/edit?usp=sharing
 
-Documentos de proceso: https://docs.google.com/document/d/1hKD4akuJ2689Qu4bUkpf1Les5NdxhkeIKsuMjQaghNs/edit?usp=sharing
+[Documentación de los pasos para producir las visualizaciones espaciales](https://github.com/montera34/airbnbeuskadi/wiki/Variaciones-espaciales-de-precios-por-plaza-en-Donostia) de precios de alquiler de plazas airbnb en Donostia.
+
+
 
 ***
 
