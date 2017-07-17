@@ -68,7 +68,7 @@ Partimos de una base de datos que recoge los anuncios del día 28 de marzo de 20
 
         **3-C) trabajo sobre carto.com**
  
-Capturas de pantalla disponibles ! [por aquí] (http://www.pearltrees.com/habsinn/item205116760).
+Capturas de pantalla disponibles por aquí: http://www.pearltrees.com/habsinn/item205116760.
 1. Conectate a [CARTO](carto.com) y crea una cuenta de usuario (capturas de pantalla 1,2)
 2. Cliquea sobre  "New map" para crear un nuevo mapa. (captura de pantalla 3)
 3. Busca los 2 archivos que necesitas: fronteras de los barrios (https://github.com/montera34/airbnbeuskadi/blob/master/data/barrios-donostia.zip --- cliquea sobre "raw zip" para bajar el archivo), datos de las viviendas (https://raw.githubusercontent.com/montera34/airbnbeuskadi/master/data/listings_con_barrios_donostia_merged.csv  --- haz clic en el botón derecho para "bajarte los datos" --- guárdalos en un tu hoja de calculo en formato .csv). (capturas de pantalla 7,8)
