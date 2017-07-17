@@ -47,7 +47,6 @@ Privilegiamos el uso de software libre, de acuerdo con nuestras ganas de facilit
         **3-C) trabajo sobre carto.com**
  
 1. Conectate a [CARTO](carto.com)carto.com y crea una cuenta de usuario (capturas de pantalla 1,2)
-
 2. Cliquea sobre  "New map" para crear un nuevo mapa. (captura de pantalla 3)
 3. Busca los 2 archivos que necesitas: fronteras de los barrios (https://github.com/montera34/airbnbeuskadi/blob/master/data/barrios-donostia.zip --- cliquea sobre "raw zip" para bajar el archivo), datos de las viviendas (https://raw.githubusercontent.com/montera34/airbnbeuskadi/master/data/listings_con_barrios_donostia_merged.csv  --- haz clic en el botón derecho para "bajarte los datos" --- guárdalos en un tu hoja de calculo en formato .csv). (capturas de pantalla 7,8)
 4. Cliquea sobre el menu "connect dataset" para subir los 2 archivos: (capturas de pantalla 4,5,6)
@@ -62,6 +61,8 @@ HERRAMIENTAS:
 
 PROCESO:
 * 1- Trabajo sobre carto.com: El objetivo es limpiar la carta para que sea más fácil crear un archivo 3D donde se visualizan las variaciones de precio por una altura espacial diferente. 
+![Resultado obtenido:](http://i65.tinypic.com/2e1acls.png)
+
 * 2- Elegir la capa de datos de los barrios y poner esa capa en color blanco o muy claro para diferenciar bien el fondo de la visualización que nos interesa
 * 3- Hacer una captura de pantalla del mapa en formato :jpeg. 
 * 4- Convertir el .jpeg en archivo .stl con embossify.com, utilizando la opción "thicker" - "darker". Embossify permite asociar cada color de cada zona a una altura propia (proporcional a los precios), Importante: elegir "width"= 5 (o otro cifra pequeña) para que las diferencias de altura entre cada quintile de precio medio se vean bien.
