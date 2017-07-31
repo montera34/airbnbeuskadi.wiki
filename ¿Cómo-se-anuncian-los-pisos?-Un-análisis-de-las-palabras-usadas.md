@@ -34,4 +34,4 @@ Aquí se verá la frecuencia absoluta de cada palabra y el porcentaje.
 
 ### Número de palabras, bigramas y trigamas (Databasic.io)
 
-Sube o copia-pega un archivo con todos los títulos de los anuncios (selecciona y copia esa columna en una hoja de cálculo) a la herramienta Wordcounter de Databasic.iohttps://databasic.io/en/wordcounter
+Sube o copia-pega un archivo con todos los títulos de los anuncios (selecciona y copia esa columna en una hoja de cálculo) a la herramienta Wordcounter de Databasic.io https://databasic.io/en/wordcounter
