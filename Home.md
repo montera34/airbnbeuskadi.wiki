@@ -1,6 +1,6 @@
-Esta es la wiki de Efecto Airbnb. Empezó siendo la wiki del taller de abril 2017 y ahora aloja odo tipo de contenido relacionado con la obtención y análisis de datos de Airbnb y otras plataformas de vivienda turísica.
+Ésta es la wiki de los talleres "Efecto Airbnb". Empezó siendo la wiki de un taller desarrollado en Donostia en abril de 2017 y ahora aloja todo tipo de contenido relacionado con la obtención y análisis de datos de Airbnb y otras plataformas de vivienda turísica.
 
-Esta página intenta poner un poco de orden en el contenido.
+Esta portada intenta poner un poco de orden en el contenido, a modo de índice.
 
 Anímate a participar.
 
