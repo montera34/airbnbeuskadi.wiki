@@ -1,3 +1,4 @@
+Existe una versión más actualiza de este manual en https://wiki.montera34.com/cuales-son-las-variaciones-de-precios-por-plaza
 
 #### 1) Preguntas, gráfico(s) objetivo(s), datos necesarios
 
