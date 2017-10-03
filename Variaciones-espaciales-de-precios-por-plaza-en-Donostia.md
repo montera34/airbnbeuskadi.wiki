@@ -1,14 +1,15 @@
 
 #### 1) Preguntas, gráfico(s) objetivo(s), datos necesarios
-         _a) ¿Cuales son el precio medio y mediano de alquiler por barrio en Donostia para una fecha dada?_
+
+a) ¿Cuales son el precio medio y mediano de alquiler por barrio en Donostia para una fecha dada?_
      Gráfico de barras 
      
 
-        _b) ¿Cuales son las variaciones de precio de alquiler en Donostia para una fecha dada?_
+b) ¿Cuales son las variaciones de precio de alquiler en Donostia para una fecha dada?_
      Mapa geográfico con 1 punto de color por vivienda.
      El color de cada zona (cuadros de unos cientos metros) varia proporcionalmente al precio medio del alquiler por plaza en esta zona. Los colores son un degradado determinado que se aplica a los quantiles estadísticos de los precios (nosotros definimos cuantos quantiles).
      
-     Datos de airbnb que necesitamos para trabajar (Columnas dentro del archivo csv):
+Datos de airbnb que necesitamos para trabajar (Columnas dentro del archivo csv):
        - Id_piso
        - Longitud
        - Latitud
@@ -16,7 +17,7 @@
        - Precio_alquiler
        - fecha del conjunto de datos (para comparar la evolución de los precios otro día en el futuro por ejemplo)
     
-     Solución: tenemos el archivo de datos de viviendas airbnb sobre qué vamos a trabajar 
+Solución: tenemos el archivo de datos de viviendas airbnb sobre qué vamos a trabajar 
                y el archivo con las coordenadas de las fronteras de los barrios de Donostia (GIS: formato .shp) 
       
 
@@ -40,7 +41,8 @@ Privilegiamos el uso de software libre, de acuerdo con nuestras ganas de facilit
 
 #### 3) Producción de las mapas
 
-        **3-A) trabajo con QGIS**
+**3-A) trabajo con QGIS**
+
 Paso 1: cargar capa csv con los datos de airbnb en QGIS. Al cargarla nos pedirá la proyección. Nos aseguramos de que es la misma en todas las capas. En este caso elegimos WGS 84: EPSG 4326.
 
 Aparecen en QGIS todos los anuncios repartidos por DSS. Algunos de ellos están en el mar. 
@@ -59,14 +61,14 @@ Paso 3: utilizamos la herramienta Unir atributos por localizacion para anadir in
  
 
 
-        **3-B) trabajo sobre los datos con una hoja de cálculo**
+**3-B) trabajo sobre los datos con una hoja de cálculo**
 
 Se transforma la nueva base de datos en hoja de calculo para limpiarla:
 Quitar informacion irrelevante (codigo de barrio, las shape lenght y area tec.) para dejar BAR_DS_O
 Nota. Resumen de metodología (ver wiki para más detalles https://github.com/montera34/airbnbeuskadi/wiki/Variaciones-espaciales-de-precios-por-plaza-en-Donostia).
 Partimos de una base de datos que recoge los anuncios del día 28 de marzo de 2017 (martes) y completada con los anuncios de una segunda base de datos (1830). Hemos calculado la media de los precios por plaza de cada anuncio. El dato precios por plaza nos permite comparar pisos de diferente tamaño. Nos hemos centrado solo en los pisos turísticos completos (1346), eliminando las habitaciones compartidas y las habitaciones privadas (suponiendo que estas no están en pisos turísticos completos, aunque sabemos que puede no ser así siempre). A cada anuncio le hemos asignado el barrio en el que se ubica y como en 3 casos no reconocía el barrio hemos eliminado estos registros (1343). También hemos eliminado otros 2 que no tenían dato de precio precio (1341). Las medias por barrio se han obtenido sobre este total de registros. Para analizar la distribución espacial hemos optado por hacer cuadriculas dado el gran número de puntos según propone carto.com.
 
-        **3-C) trabajo sobre carto.com**
+**3-C) trabajo sobre carto.com**
  
 Capturas de pantalla disponibles por aquí: http://www.pearltrees.com/habsinn/item205116760.
 1. Conectate a [CARTO](carto.com) y crea una cuenta de usuario (capturas de pantalla 1,2)
@@ -75,7 +77,7 @@ Capturas de pantalla disponibles por aquí: http://www.pearltrees.com/habsinn/it
 4. Cliquea sobre el menu "connect dataset" para subir los 2 archivos: (capturas de pantalla 4,5,6)
 5. Cliquea sobre el símbolo para modificar tu nuevo mapa "untitled map" : darle un título, una descripción y luego trabajar sobre los datos...(captura de pantalla 9)
 
-      **3-D) trabajo para dibujar y imprimir las variaciones de precio por zona en la forma de un mapa 3D**
+**3-D) trabajo para dibujar y imprimir las variaciones de precio por zona en la forma de un mapa 3D**
 
 HERRAMIENTAS:
 * embossify.com
